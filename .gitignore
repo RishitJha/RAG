@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and credentials
+.env
+*.token
+
+# Generated data and caches
+*.step
+*.stp
+*.sqlite
+*.db
+*.jsonl
+kuzu_db*/
+cache/
+
+# Model files
+*.pt
+*.pth
+*.gguf

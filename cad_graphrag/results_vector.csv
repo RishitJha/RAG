@@ -1,0 +1,83 @@
+qid,qtype,tmpl,method,run,gold,pred,correct,valid,route,query,seconds,error,cached
+Q001,lookup,max_hole_dia,vector_rag,0,11.0,11.0,True,,,,8.48,,False
+Q002,lookup,max_hole_dia,vector_rag,0,6.6,6.6,True,,,,0.39,,False
+Q003,lookup,max_hole_dia,vector_rag,0,20.0,20.0,True,,,,0.39,,False
+Q004,lookup,max_hole_dia,vector_rag,0,40.0,40.0,True,,,,0.4,,False
+Q005,lookup,max_hole_dia,vector_rag,0,9.0,9.0,True,,,,0.39,,False
+Q006,lookup,max_hole_dia,vector_rag,0,8.5,8.5,True,,,,0.4,,False
+Q007,lookup,max_hole_dia,vector_rag,0,6.8,6.8,True,,,,0.39,,False
+Q008,lookup,max_hole_dia,vector_rag,0,5.0,5.0,True,,,,0.39,,False
+Q009,lookup,max_hole_dia,vector_rag,0,40.0,11.0,False,,,,0.39,,False
+Q010,lookup,max_hole_dia,vector_rag,0,5.0,3.3,False,,,,0.4,,False
+Q011,lookup,pocket_depth,vector_rag,0,5.0,5.0,True,,,,0.4,,False
+Q012,lookup,pocket_depth,vector_rag,0,6.0,6.0,True,,,,0.4,,False
+Q013,lookup,pocket_depth,vector_rag,0,4.0,4.0,True,,,,0.39,,False
+Q014,lookup,pocket_depth,vector_rag,0,3.0,3.0,True,,,,0.4,,False
+Q015,lookup,pocket_depth,vector_rag,0,4.0,4.0,True,,,,0.4,,False
+Q016,lookup,pocket_depth,vector_rag,0,6.0,6.0,True,,,,0.4,,False
+Q017,lookup,pocket_depth,vector_rag,0,8.0,8.0,True,,,,0.4,,False
+Q018,lookup,pocket_depth,vector_rag,0,4.0,4.0,True,,,,0.4,,False
+Q019,lookup,pocket_depth,vector_rag,0,3.0,3.0,True,,,,0.4,,False
+Q020,lookup,pocket_depth,vector_rag,0,4.0,4.0,True,,,,0.41,,False
+Q021,lookup,material,vector_rag,0,Steel AISI 1045,"""Steel AISI 1045""",True,,,,16.58,,False
+Q022,lookup,material,vector_rag,0,Aluminum 6061,"""Aluminum 6061""",True,,,,0.58,,False
+Q023,lookup,material,vector_rag,0,Aluminum 6061,"""Aluminum 6061""",True,,,,0.57,,False
+Q024,lookup,material,vector_rag,0,Steel AISI 1045,"""Steel AISI 1045""",True,,,,0.6,,False
+Q025,lookup,material,vector_rag,0,Stainless Steel 304,"""Stainless Steel 304""",True,,,,0.57,,False
+Q026,lookup,material,vector_rag,0,Steel AISI 1045,"""Steel AISI 1045""",True,,,,0.6,,False
+Q027,lookup,material,vector_rag,0,Aluminum 6061,"""Aluminum 6061""",True,,,,0.58,,False
+Q028,lookup,material,vector_rag,0,Aluminum 6061,"""Aluminum 6061""",True,,,,0.54,,False
+Q029,lookup,material,vector_rag,0,Aluminum 6061,"""Aluminum 6061""",True,,,,0.58,,False
+Q030,lookup,material,vector_rag,0,Aluminum 6061,"""Aluminum 6061""",True,,,,0.58,,False
+Q031,aggregate,count_through,vector_rag,0,5,4,False,,,,0.35,,False
+Q032,aggregate,count_through,vector_rag,0,4,4,True,,,,0.26,,False
+Q033,aggregate,count_through,vector_rag,0,9,5,False,,,,0.32,,False
+Q034,aggregate,count_through,vector_rag,0,4,2,False,,,,0.33,,False
+Q035,aggregate,count_through,vector_rag,0,7,5,False,,,,0.32,,False
+Q036,aggregate,count_through,vector_rag,0,4,3,False,,,,0.33,,False
+Q037,aggregate,count_through,vector_rag,0,0,0,True,,,,0.33,,False
+Q038,aggregate,count_through,vector_rag,0,2,2,True,,,,0.33,,False
+Q039,aggregate,count_through,vector_rag,0,2,2,True,,,,0.33,,False
+Q040,aggregate,count_through,vector_rag,0,2,2,True,,,,0.32,,False
+Q041,aggregate,parts_with_blind,vector_rag,0,12,"[""P028"", ""P014"", ""P028"", ""P008"", ""P001""]",False,,,,0.79,,False
+Q042,aggregate,through_by_material,vector_rag,0,56,6,False,,,,5.23,,False
+Q043,aggregate,through_by_material,vector_rag,0,37,4,False,,,,0.36,,False
+Q044,aggregate,through_by_material,vector_rag,0,45,4,False,,,,0.35,,False
+Q045,topology,concave_pairs,vector_rag,0,0,2,False,,,,8.54,,False
+Q046,topology,concave_pairs,vector_rag,0,0,1,False,,,,6.28,,False
+Q047,topology,concave_pairs,vector_rag,0,10,2,False,,,,6.0,,False
+Q048,topology,concave_pairs,vector_rag,0,1,0,False,,,,8.44,,False
+Q049,topology,concave_pairs,vector_rag,0,1,0,False,,,,9.7,,False
+Q050,topology,concave_pairs,vector_rag,0,9,8,False,,,,19.88,,False
+Q051,topology,concave_pairs,vector_rag,0,9,0}.,False,,,,6.05,,False
+Q052,topology,concave_pairs,vector_rag,0,0,2,False,,,,7.8,,False
+Q053,topology,concave_pairs,vector_rag,0,2,8,False,,,,15.85,,False
+Q054,topology,concave_pairs,vector_rag,0,0,6,False,,,,8.02,,False
+Q055,topology,faces_next_to_cyl,vector_rag,0,2,5,False,,,,0.45,,False
+Q056,topology,faces_next_to_cyl,vector_rag,0,4,6,False,,,,0.45,,False
+Q057,topology,faces_next_to_cyl,vector_rag,0,2,6,False,,,,0.35,,False
+Q058,topology,faces_next_to_cyl,vector_rag,0,2,5,False,,,,0.43,,False
+Q059,topology,faces_next_to_cyl,vector_rag,0,2,1,False,,,,0.49,,False
+Q060,topology,faces_next_to_cyl,vector_rag,0,2,5,False,,,,0.42,,False
+Q061,topology,faces_next_to_cyl,vector_rag,0,2,3,False,,,,0.45,,False
+Q062,topology,faces_next_to_cyl,vector_rag,0,3,8,False,,,,0.35,,False
+Q063,topology,faces_next_to_cyl,vector_rag,0,3,8,False,,,,0.43,,False
+Q064,topology,faces_next_to_cyl,vector_rag,0,2,3,False,,,,0.42,,False
+Q065,cross_source,blind_for_thread,vector_rag,0,"['P001', 'P009', 'P029']","[""P014"", ""P025""]",False,,,,6.32,,False
+Q066,cross_source,blind_for_thread,vector_rag,0,['P008'],"[""P025"", ""P028"", ""P014""]",False,,,,8.25,,False
+Q067,cross_source,blind_for_thread,vector_rag,0,"['P007', 'P014', 'P025', 'P026']",[],False,,,,8.83,,False
+Q068,cross_source,blind_for_thread,vector_rag,0,"['P003', 'P004', 'P023', 'P028']",[],False,,,,9.01,,False
+Q069,cross_source,mass_g,vector_rag,0,558.6029145314279,71.16,False,,,,0.67,,False
+Q070,cross_source,mass_g,vector_rag,0,365.4283373251989,368.191,True,,,,6.64,,False
+Q071,cross_source,mass_g,vector_rag,0,236.7691588331218,69.5,False,,,,0.47,,False
+Q072,cross_source,mass_g,vector_rag,0,501.18518938517263,0.63845,False,,,,0.6,,False
+Q073,cross_source,mass_g,vector_rag,0,630.0607323399568,78.758,False,,,,0.59,,False
+Q074,cross_source,mass_g,vector_rag,0,1793.135635348943,224142 * 8,False,,,,0.52,,False
+Q075,cross_source,mass_g,vector_rag,0,134.761134565669,49.912,False,,,,0.46,,False
+Q076,cross_source,mass_g,vector_rag,0,398.93200152346293,98.5,False,,,,0.35,,False
+Q077,cross_source,mass_g,vector_rag,0,1247.1938266183554,1257.19,True,,,,6.81,,False
+Q078,cross_source,mass_g,vector_rag,0,1670.8125162189594,1680.3,True,,,,5.54,,False
+Q079,knowledge,tap_drill,vector_rag,0,8.5,8.5,True,,,,0.49,,False
+Q080,knowledge,tap_drill,vector_rag,0,5.0,5.0,True,,,,0.47,,False
+Q081,knowledge,tap_drill,vector_rag,0,2.5,2.5,True,,,,0.48,,False
+Q082,knowledge,tap_drill,vector_rag,0,10.2,10.2,True,,,,0.47,,False
