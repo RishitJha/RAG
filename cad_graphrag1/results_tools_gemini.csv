@@ -1,0 +1,83 @@
+qid,qtype,tmpl,method,run,gold,pred,correct,valid,route,query,seconds,error,cached
+Q001,lookup,max_hole_dia,tools,0,11.0,11.0,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P016""}}",0.0,,True
+Q002,lookup,max_hole_dia,tools,0,6.6,6.6,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P014""}}",0.0,,True
+Q003,lookup,max_hole_dia,tools,0,20.0,20.0,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P018""}}",2.48,,False
+Q004,lookup,max_hole_dia,tools,0,40.0,40.0,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P022""}}",4.72,,False
+Q005,lookup,max_hole_dia,tools,0,9.0,9.0,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P025""}}",3.52,,False
+Q006,lookup,max_hole_dia,tools,0,8.5,8.5,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P013""}}",4.97,,False
+Q007,lookup,max_hole_dia,tools,0,6.8,6.8,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P029""}}",7.77,,False
+Q008,lookup,max_hole_dia,tools,0,5.0,5.0,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P026""}}",3.65,,False
+Q009,lookup,max_hole_dia,tools,0,40.0,40.0,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P027""}}",3.92,,False
+Q010,lookup,max_hole_dia,tools,0,5.0,5.0,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P007""}}",4.82,,False
+Q011,lookup,pocket_depth,tools,0,5.0,5.0,True,True,,"{""tool"": ""feature_dimension"", ""args"": {""part_id"": ""P009"", ""feature_type"": ""pocket"", ""field"": ""depth""}}",5.03,,False
+Q012,lookup,pocket_depth,tools,0,6.0,6.0,True,True,,"{""tool"": ""feature_dimension"", ""args"": {""part_id"": ""P026"", ""feature_type"": ""pocket"", ""field"": ""depth""}}",5.33,,False
+Q013,lookup,pocket_depth,tools,0,4.0,4.0,True,True,,"{""tool"": ""feature_dimension"", ""args"": {""part_id"": ""P029"", ""feature_type"": ""pocket"", ""field"": ""depth""}}",4.53,,False
+Q014,lookup,pocket_depth,tools,0,3.0,3.0,True,True,,"{""tool"": ""feature_dimension"", ""args"": {""part_id"": ""P023"", ""feature_type"": ""pocket"", ""field"": ""depth""}}",5.59,,False
+Q015,lookup,pocket_depth,tools,0,4.0,4.0,True,True,,"{""tool"": ""feature_dimension"", ""args"": {""part_id"": ""P013"", ""feature_type"": ""pocket"", ""field"": ""depth""}}",4.63,,False
+Q016,lookup,pocket_depth,tools,0,6.0,6.0,True,True,,"{""tool"": ""feature_dimension"", ""args"": {""part_id"": ""P004"", ""feature_type"": ""pocket"", ""field"": ""depth""}}",5.93,,False
+Q017,lookup,pocket_depth,tools,0,8.0,8.0,True,True,,"{""tool"": ""feature_dimension"", ""args"": {""part_id"": ""P021"", ""feature_type"": ""pocket"", ""field"": ""depth""}}",3.69,,False
+Q018,lookup,pocket_depth,tools,0,4.0,4.0,True,True,,"{""tool"": ""feature_dimension"", ""args"": {""part_id"": ""P001"", ""feature_type"": ""pocket"", ""field"": ""depth""}}",5.56,,False
+Q019,lookup,pocket_depth,tools,0,3.0,3.0,True,True,,"{""tool"": ""feature_dimension"", ""args"": {""part_id"": ""P028"", ""feature_type"": ""pocket"", ""field"": ""depth""}}",6.96,,False
+Q020,lookup,pocket_depth,tools,0,4.0,4.0,True,True,,"{""tool"": ""feature_dimension"", ""args"": {""part_id"": ""P003"", ""feature_type"": ""pocket"", ""field"": ""depth""}}",6.13,,False
+Q021,lookup,material,tools,0,Steel AISI 1045,Steel AISI 1045,True,True,,"{""tool"": ""get_material"", ""args"": {""part_id"": ""P026""}}",15.36,,False
+Q022,lookup,material,tools,0,Aluminum 6061,Aluminum 6061,True,True,,"{""tool"": ""get_material"", ""args"": {""part_id"": ""P001""}}",1.06,,False
+Q023,lookup,material,tools,0,Aluminum 6061,Aluminum 6061,True,True,,"{""tool"": ""get_material"", ""args"": {""part_id"": ""P027""}}",4.85,,False
+Q024,lookup,material,tools,0,Steel AISI 1045,Steel AISI 1045,True,True,,"{""tool"": ""get_material"", ""args"": {""part_id"": ""P004""}}",8.43,,False
+Q025,lookup,material,tools,0,Stainless Steel 304,Stainless Steel 304,True,True,,"{""tool"": ""get_material"", ""args"": {""part_id"": ""P018""}}",1.46,,False
+Q026,lookup,material,tools,0,Steel AISI 1045,Steel AISI 1045,True,True,,"{""tool"": ""get_material"", ""args"": {""part_id"": ""P012""}}",4.93,,False
+Q027,lookup,material,tools,0,Aluminum 6061,Aluminum 6061,True,True,,"{""tool"": ""get_material"", ""args"": {""part_id"": ""P008""}}",4.99,,False
+Q028,lookup,material,tools,0,Aluminum 6061,Aluminum 6061,True,True,,"{""tool"": ""get_material"", ""args"": {""part_id"": ""P003""}}",6.73,,False
+Q029,lookup,material,tools,0,Aluminum 6061,Aluminum 6061,True,True,,"{""tool"": ""get_material"", ""args"": {""part_id"": ""P029""}}",3.47,,False
+Q030,lookup,material,tools,0,Aluminum 6061,Aluminum 6061,True,True,,"{""tool"": ""get_material"", ""args"": {""part_id"": ""P007""}}",4.9,,False
+Q031,aggregate,count_through,tools,0,5,5,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""P005""}}",4.93,,False
+Q032,aggregate,count_through,tools,0,4,4,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""P029""}}",5.01,,False
+Q033,aggregate,count_through,tools,0,9,9,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""P006""}}",4.83,,False
+Q034,aggregate,count_through,tools,0,4,4,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""P002""}}",11.92,,False
+Q035,aggregate,count_through,tools,0,7,7,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""P030""}}",0.82,,False
+Q036,aggregate,count_through,tools,0,4,4,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""P008""}}",12.09,,False
+Q037,aggregate,count_through,tools,0,0,0,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""P023""}}",5.86,,False
+Q038,aggregate,count_through,tools,0,2,2,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""P021""}}",3.93,,False
+Q039,aggregate,count_through,tools,0,2,2,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""P011""}}",5.2,,False
+Q040,aggregate,count_through,tools,0,2,2,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""P009""}}",5.43,,False
+Q041,aggregate,parts_with_blind,tools,0,12,12,True,True,,"{""tool"": ""count_parts_with_feature"", ""args"": {""feature_type"": ""blind_hole""}}",4.47,,False
+Q042,aggregate,through_by_material,tools,0,56,56,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""material"": ""Aluminum 6061""}}",5.09,,False
+Q043,aggregate,through_by_material,tools,0,37,37,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""material"": ""Steel AISI 1045""}}",5.08,,False
+Q044,aggregate,through_by_material,tools,0,45,45,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""material"": ""Stainless Steel 304""}}",5.9,,False
+Q045,topology,concave_pairs,tools,0,0,0,True,True,,"{""tool"": ""count_concave_pairs"", ""args"": {""part_id"": ""P027""}}",10.81,,False
+Q046,topology,concave_pairs,tools,0,0,0,True,True,,"{""tool"": ""count_concave_pairs"", ""args"": {""part_id"": ""P019""}}",2.45,,False
+Q047,topology,concave_pairs,tools,0,10,10,True,True,,"{""tool"": ""count_concave_pairs"", ""args"": {""part_id"": ""P026""}}",6.21,,False
+Q048,topology,concave_pairs,tools,0,1,1,True,True,,"{""tool"": ""count_concave_pairs"", ""args"": {""part_id"": ""P025""}}",2.01,,False
+Q049,topology,concave_pairs,tools,0,1,1,True,True,,"{""tool"": ""count_concave_pairs"", ""args"": {""part_id"": ""P014""}}",4.97,,False
+Q050,topology,concave_pairs,tools,0,9,9,True,True,,"{""tool"": ""count_concave_pairs"", ""args"": {""part_id"": ""P009""}}",6.75,,False
+Q051,topology,concave_pairs,tools,0,9,9,True,True,,"{""tool"": ""count_concave_pairs"", ""args"": {""part_id"": ""P029""}}",3.36,,False
+Q052,topology,concave_pairs,tools,0,0,0,True,True,,"{""tool"": ""count_concave_pairs"", ""args"": {""part_id"": ""P022""}}",4.76,,False
+Q053,topology,concave_pairs,tools,0,2,2,True,True,,"{""tool"": ""count_concave_pairs"", ""args"": {""part_id"": ""P008""}}",8.61,,False
+Q054,topology,concave_pairs,tools,0,0,0,True,True,,"{""tool"": ""count_concave_pairs"", ""args"": {""part_id"": ""P010""}}",13.92,,False
+Q055,topology,faces_next_to_cyl,tools,0,2,2,True,True,,"{""tool"": ""count_faces_adjacent_to_cylinder"", ""args"": {""part_id"": ""P005""}}",1.91,,False
+Q056,topology,faces_next_to_cyl,tools,0,4,4,True,True,,"{""tool"": ""count_faces_adjacent_to_cylinder"", ""args"": {""part_id"": ""P008""}}",7.42,,False
+Q057,topology,faces_next_to_cyl,tools,0,2,2,True,True,,"{""tool"": ""count_faces_adjacent_to_cylinder"", ""args"": {""part_id"": ""P018""}}",2.45,,False
+Q058,topology,faces_next_to_cyl,tools,0,2,2,True,True,,"{""tool"": ""count_faces_adjacent_to_cylinder"", ""args"": {""part_id"": ""P017""}}",5.03,,False
+Q059,topology,faces_next_to_cyl,tools,0,2,2,True,True,,"{""tool"": ""count_faces_adjacent_to_cylinder"", ""args"": {""part_id"": ""P010""}}",8.35,,False
+Q060,topology,faces_next_to_cyl,tools,0,2,2,True,True,,"{""tool"": ""count_faces_adjacent_to_cylinder"", ""args"": {""part_id"": ""P015""}}",0.75,,False
+Q061,topology,faces_next_to_cyl,tools,0,2,2,True,True,,"{""tool"": ""count_faces_adjacent_to_cylinder"", ""args"": {""part_id"": ""P013""}}",8.53,,False
+Q062,topology,faces_next_to_cyl,tools,0,3,3,True,True,,"{""tool"": ""count_faces_adjacent_to_cylinder"", ""args"": {""part_id"": ""P007""}}",1.35,,False
+Q063,topology,faces_next_to_cyl,tools,0,3,3,True,True,,"{""tool"": ""count_faces_adjacent_to_cylinder"", ""args"": {""part_id"": ""P025""}}",4.98,,False
+Q064,topology,faces_next_to_cyl,tools,0,2,2,True,True,,"{""tool"": ""count_faces_adjacent_to_cylinder"", ""args"": {""part_id"": ""P030""}}",7.19,,False
+Q065,cross_source,blind_for_thread,tools,0,"['P001', 'P009', 'P029']","['P001', 'P009', 'P029']",True,True,,"{""tool"": ""parts_with_blind_hole_for_thread"", ""args"": {""designation"": ""M4""}}",7.33,,False
+Q066,cross_source,blind_for_thread,tools,0,['P008'],['P008'],True,True,,"{""tool"": ""parts_with_blind_hole_for_thread"", ""args"": {""designation"": ""M5""}}",3.03,,False
+Q067,cross_source,blind_for_thread,tools,0,"['P007', 'P014', 'P025', 'P026']","['P007', 'P014', 'P025', 'P026']",True,True,,"{""tool"": ""parts_with_blind_hole_for_thread"", ""args"": {""designation"": ""M6""}}",5.31,,False
+Q068,cross_source,blind_for_thread,tools,0,"['P003', 'P004', 'P023', 'P028']","['P003', 'P004', 'P023', 'P028']",True,True,,"{""tool"": ""parts_with_blind_hole_for_thread"", ""args"": {""designation"": ""M8""}}",3.1,,False
+Q069,cross_source,mass_g,tools,0,558.6029145314279,558.6029145314279,True,True,,"{""tool"": ""get_mass_g"", ""args"": {""part_id"": ""P011""}}",4.29,,False
+Q070,cross_source,mass_g,tools,0,365.4283373251989,365.4283373251989,True,True,,"{""tool"": ""get_mass_g"", ""args"": {""part_id"": ""P026""}}",15.43,,False
+Q071,cross_source,mass_g,tools,0,236.7691588331218,236.7691588331218,True,True,,"{""tool"": ""get_mass_g"", ""args"": {""part_id"": ""P015""}}",1.05,,False
+Q072,cross_source,mass_g,tools,0,501.18518938517263,501.18518938517263,True,True,,"{""tool"": ""get_mass_g"", ""args"": {""part_id"": ""P014""}}",7.87,,False
+Q073,cross_source,mass_g,tools,0,630.0607323399568,630.0607323399568,True,True,,"{""tool"": ""get_mass_g"", ""args"": {""part_id"": ""P010""}}",6.6,,False
+Q074,cross_source,mass_g,tools,0,1793.135635348943,1793.135635348943,True,True,,"{""tool"": ""get_mass_g"", ""args"": {""part_id"": ""P005""}}",0.86,,False
+Q075,cross_source,mass_g,tools,0,134.761134565669,134.761134565669,True,True,,"{""tool"": ""get_mass_g"", ""args"": {""part_id"": ""P008""}}",4.75,,False
+Q076,cross_source,mass_g,tools,0,398.93200152346293,398.93200152346293,True,True,,"{""tool"": ""get_mass_g"", ""args"": {""part_id"": ""P017""}}",6.82,,False
+Q077,cross_source,mass_g,tools,0,1247.1938266183554,1247.1938266183554,True,True,,"{""tool"": ""get_mass_g"", ""args"": {""part_id"": ""P019""}}",12.8,,False
+Q078,cross_source,mass_g,tools,0,1670.8125162189594,1670.8125162189594,True,True,,"{""tool"": ""get_mass_g"", ""args"": {""part_id"": ""P021""}}",2.36,,False
+Q079,knowledge,tap_drill,tools,0,8.5,8.5,True,True,,"{""tool"": ""get_tap_drill"", ""args"": {""designation"": ""M10""}}",6.95,,False
+Q080,knowledge,tap_drill,tools,0,5.0,5.0,True,True,,"{""tool"": ""get_tap_drill"", ""args"": {""designation"": ""M6""}}",8.05,,False
+Q081,knowledge,tap_drill,tools,0,2.5,2.5,True,True,,"{""tool"": ""get_tap_drill"", ""args"": {""designation"": ""M3""}}",6.11,,False
+Q082,knowledge,tap_drill,tools,0,10.2,10.2,True,True,,"{""tool"": ""get_tap_drill"", ""args"": {""designation"": ""M12""}}",0.82,,False

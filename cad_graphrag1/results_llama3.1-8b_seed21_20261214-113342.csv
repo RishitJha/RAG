@@ -1,0 +1,83 @@
+qid,qtype,tmpl,method,run,gold,pred,correct,valid,route,query,seconds,error,cached
+Q001,lookup,max_hole_dia,tools,0,11.0,None,False,False,,,0.0,'tools',False
+Q002,lookup,max_hole_dia,tools,0,6.6,None,False,False,,,0.0,'tools',False
+Q003,lookup,max_hole_dia,tools,0,20.0,None,False,False,,,0.0,'tools',False
+Q004,lookup,max_hole_dia,tools,0,40.0,None,False,False,,,0.0,'tools',False
+Q005,lookup,max_hole_dia,tools,0,9.0,None,False,False,,,0.0,'tools',False
+Q006,lookup,max_hole_dia,tools,0,8.5,None,False,False,,,0.0,'tools',False
+Q007,lookup,max_hole_dia,tools,0,6.8,None,False,False,,,0.0,'tools',False
+Q008,lookup,max_hole_dia,tools,0,5.0,None,False,False,,,0.0,'tools',False
+Q009,lookup,max_hole_dia,tools,0,40.0,None,False,False,,,0.0,'tools',False
+Q010,lookup,max_hole_dia,tools,0,5.0,None,False,False,,,0.0,'tools',False
+Q011,lookup,pocket_depth,tools,0,5.0,None,False,False,,,0.0,'tools',False
+Q012,lookup,pocket_depth,tools,0,6.0,None,False,False,,,0.0,'tools',False
+Q013,lookup,pocket_depth,tools,0,4.0,None,False,False,,,0.0,'tools',False
+Q014,lookup,pocket_depth,tools,0,3.0,None,False,False,,,0.0,'tools',False
+Q015,lookup,pocket_depth,tools,0,4.0,None,False,False,,,0.0,'tools',False
+Q016,lookup,pocket_depth,tools,0,6.0,None,False,False,,,0.0,'tools',False
+Q017,lookup,pocket_depth,tools,0,8.0,None,False,False,,,0.0,'tools',False
+Q018,lookup,pocket_depth,tools,0,4.0,None,False,False,,,0.0,'tools',False
+Q019,lookup,pocket_depth,tools,0,3.0,None,False,False,,,0.0,'tools',False
+Q020,lookup,pocket_depth,tools,0,4.0,None,False,False,,,0.0,'tools',False
+Q021,lookup,material,tools,0,Steel AISI 1045,None,False,False,,,0.0,'tools',False
+Q022,lookup,material,tools,0,Aluminum 6061,None,False,False,,,0.0,'tools',False
+Q023,lookup,material,tools,0,Aluminum 6061,None,False,False,,,0.0,'tools',False
+Q024,lookup,material,tools,0,Steel AISI 1045,None,False,False,,,0.0,'tools',False
+Q025,lookup,material,tools,0,Stainless Steel 304,None,False,False,,,0.0,'tools',False
+Q026,lookup,material,tools,0,Steel AISI 1045,None,False,False,,,0.0,'tools',False
+Q027,lookup,material,tools,0,Aluminum 6061,None,False,False,,,0.0,'tools',False
+Q028,lookup,material,tools,0,Aluminum 6061,None,False,False,,,0.0,'tools',False
+Q029,lookup,material,tools,0,Aluminum 6061,None,False,False,,,0.0,'tools',False
+Q030,lookup,material,tools,0,Aluminum 6061,None,False,False,,,0.0,'tools',False
+Q031,aggregate,count_through,tools,0,5,None,False,False,,,0.0,'tools',False
+Q032,aggregate,count_through,tools,0,4,None,False,False,,,0.0,'tools',False
+Q033,aggregate,count_through,tools,0,9,None,False,False,,,0.0,'tools',False
+Q034,aggregate,count_through,tools,0,4,None,False,False,,,0.0,'tools',False
+Q035,aggregate,count_through,tools,0,7,None,False,False,,,0.0,'tools',False
+Q036,aggregate,count_through,tools,0,4,None,False,False,,,0.0,'tools',False
+Q037,aggregate,count_through,tools,0,0,None,False,False,,,0.0,'tools',False
+Q038,aggregate,count_through,tools,0,2,None,False,False,,,0.0,'tools',False
+Q039,aggregate,count_through,tools,0,2,None,False,False,,,0.0,'tools',False
+Q040,aggregate,count_through,tools,0,2,None,False,False,,,0.0,'tools',False
+Q041,aggregate,parts_with_blind,tools,0,12,None,False,False,,,0.0,'tools',False
+Q042,aggregate,through_by_material,tools,0,56,None,False,False,,,0.0,'tools',False
+Q043,aggregate,through_by_material,tools,0,37,None,False,False,,,0.0,'tools',False
+Q044,aggregate,through_by_material,tools,0,45,None,False,False,,,0.0,'tools',False
+Q045,topology,concave_pairs,tools,0,0,None,False,False,,,0.0,'tools',False
+Q046,topology,concave_pairs,tools,0,0,None,False,False,,,0.0,'tools',False
+Q047,topology,concave_pairs,tools,0,10,None,False,False,,,0.0,'tools',False
+Q048,topology,concave_pairs,tools,0,1,None,False,False,,,0.0,'tools',False
+Q049,topology,concave_pairs,tools,0,1,None,False,False,,,0.0,'tools',False
+Q050,topology,concave_pairs,tools,0,9,None,False,False,,,0.0,'tools',False
+Q051,topology,concave_pairs,tools,0,9,None,False,False,,,0.0,'tools',False
+Q052,topology,concave_pairs,tools,0,0,None,False,False,,,0.0,'tools',False
+Q053,topology,concave_pairs,tools,0,2,None,False,False,,,0.0,'tools',False
+Q054,topology,concave_pairs,tools,0,0,None,False,False,,,0.0,'tools',False
+Q055,topology,faces_next_to_cyl,tools,0,2,None,False,False,,,0.0,'tools',False
+Q056,topology,faces_next_to_cyl,tools,0,4,None,False,False,,,0.0,'tools',False
+Q057,topology,faces_next_to_cyl,tools,0,2,None,False,False,,,0.0,'tools',False
+Q058,topology,faces_next_to_cyl,tools,0,2,None,False,False,,,0.0,'tools',False
+Q059,topology,faces_next_to_cyl,tools,0,2,None,False,False,,,0.0,'tools',False
+Q060,topology,faces_next_to_cyl,tools,0,2,None,False,False,,,0.0,'tools',False
+Q061,topology,faces_next_to_cyl,tools,0,2,None,False,False,,,0.0,'tools',False
+Q062,topology,faces_next_to_cyl,tools,0,3,None,False,False,,,0.0,'tools',False
+Q063,topology,faces_next_to_cyl,tools,0,3,None,False,False,,,0.0,'tools',False
+Q064,topology,faces_next_to_cyl,tools,0,2,None,False,False,,,0.0,'tools',False
+Q065,cross_source,blind_for_thread,tools,0,"['P001', 'P009', 'P029']",None,False,False,,,0.0,'tools',False
+Q066,cross_source,blind_for_thread,tools,0,['P008'],None,False,False,,,0.0,'tools',False
+Q067,cross_source,blind_for_thread,tools,0,"['P007', 'P014', 'P025', 'P026']",None,False,False,,,0.0,'tools',False
+Q068,cross_source,blind_for_thread,tools,0,"['P003', 'P004', 'P023', 'P028']",None,False,False,,,0.0,'tools',False
+Q069,cross_source,mass_g,tools,0,558.6029145314279,None,False,False,,,0.0,'tools',False
+Q070,cross_source,mass_g,tools,0,365.4283373251989,None,False,False,,,0.0,'tools',False
+Q071,cross_source,mass_g,tools,0,236.7691588331218,None,False,False,,,0.0,'tools',False
+Q072,cross_source,mass_g,tools,0,501.18518938517263,None,False,False,,,0.0,'tools',False
+Q073,cross_source,mass_g,tools,0,630.0607323399568,None,False,False,,,0.0,'tools',False
+Q074,cross_source,mass_g,tools,0,1793.135635348943,None,False,False,,,0.0,'tools',False
+Q075,cross_source,mass_g,tools,0,134.761134565669,None,False,False,,,0.0,'tools',False
+Q076,cross_source,mass_g,tools,0,398.93200152346293,None,False,False,,,0.0,'tools',False
+Q077,cross_source,mass_g,tools,0,1247.1938266183554,None,False,False,,,0.0,'tools',False
+Q078,cross_source,mass_g,tools,0,1670.8125162189594,None,False,False,,,0.0,'tools',False
+Q079,knowledge,tap_drill,tools,0,8.5,None,False,False,,,0.0,'tools',False
+Q080,knowledge,tap_drill,tools,0,5.0,None,False,False,,,0.0,'tools',False
+Q081,knowledge,tap_drill,tools,0,2.5,None,False,False,,,0.0,'tools',False
+Q082,knowledge,tap_drill,tools,0,10.2,None,False,False,,,0.0,'tools',False

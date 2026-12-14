@@ -1,0 +1,60 @@
+qid,qtype,tmpl,method,run,gold,pred,correct,valid,route,query,seconds,error,cached
+R001,aggregate,count_through,sql,0,1,0,False,True,,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R1' AND type='through_hole'",5.91,,False
+R001,aggregate,count_through,cypher,0,1,0,False,True,,"MATCH (p:Part {id:'R1'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'})
+RETURN count(f)",1.28,,False
+R001,aggregate,count_through,router,0,1,0,False,True,sql,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R1' AND type='through_hole'",0.14,,True
+R001,aggregate,count_through,tools,0,1,0,False,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""R1""}}",0.93,,False
+R002,aggregate,count_through,sql,0,4,2,False,True,,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R2' AND type='through_hole'",0.67,,False
+R002,aggregate,count_through,cypher,0,4,2,False,True,,"MATCH (p:Part {id:'R2'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'})
+RETURN count(f)",0.93,,False
+R002,aggregate,count_through,router,0,4,2,False,True,sql,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R2' AND type='through_hole'",0.09,,True
+R002,aggregate,count_through,tools,0,4,2,False,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""R2""}}",0.69,,False
+R003,aggregate,count_through,sql,0,0,0,True,True,,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R3' AND type='through_hole'",0.66,,False
+R003,aggregate,count_through,cypher,0,0,0,True,True,,"MATCH (p:Part {id:'R3'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'})
+RETURN count(f)",0.93,,False
+R003,aggregate,count_through,router,0,0,0,True,True,sql,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R3' AND type='through_hole'",0.08,,True
+R003,aggregate,count_through,tools,0,0,0,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""R3""}}",0.69,,False
+R004,aggregate,count_through,sql,0,13,13,True,True,,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R4' AND type='through_hole'",0.67,,False
+R004,aggregate,count_through,cypher,0,13,13,True,True,,"MATCH (p:Part {id:'R4'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'})
+RETURN count(f)",0.93,,False
+R004,aggregate,count_through,router,0,13,13,True,True,sql,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R4' AND type='through_hole'",0.08,,True
+R004,aggregate,count_through,tools,0,13,13,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""R4""}}",0.69,,False
+R005,aggregate,count_through,sql,0,4,4,True,True,,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R5' AND type='through_hole'",0.68,,False
+R005,aggregate,count_through,cypher,0,4,4,True,True,,"MATCH (p:Part {id:'R5'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'})
+RETURN count(f)",0.93,,False
+R005,aggregate,count_through,router,0,4,4,True,True,sql,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R5' AND type='through_hole'",0.08,,True
+R005,aggregate,count_through,tools,0,4,4,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""R5""}}",0.69,,False
+R006,aggregate,count_through,sql,0,0,0,True,True,,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R6' AND type='through_hole'",0.67,,False
+R006,aggregate,count_through,cypher,0,0,0,True,True,,"MATCH (p:Part {id:'R6'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'})
+RETURN count(f)",0.93,,False
+R006,aggregate,count_through,router,0,0,0,True,True,sql,"SELECT COUNT(*) 
+FROM features 
+WHERE part_id='R6' AND type='through_hole'",0.08,,True
+R006,aggregate,count_through,tools,0,0,0,True,True,,"{""tool"": ""count_features"", ""args"": {""feature_type"": ""through_hole"", ""part_id"": ""R6""}}",0.7,,False
+R007,aggregate,parts_with_blind,sql,0,4,2,False,True,,SELECT COUNT(DISTINCT part_id) FROM features WHERE type='blind_hole',0.0,,True
+R007,aggregate,parts_with_blind,cypher,0,4,2,False,True,,"MATCH (p:Part)-[:HAS_FEATURE]->(f:Feature {type:'blind_hole'})
+RETURN count(DISTINCT p)",0.0,,True
+R007,aggregate,parts_with_blind,router,0,4,2,False,True,sql,SELECT COUNT(DISTINCT part_id) FROM features WHERE type='blind_hole',0.0,,True
+R007,aggregate,parts_with_blind,tools,0,4,2,False,True,,"{""tool"": ""count_parts_with_feature"", ""args"": {""feature_type"": ""blind_hole""}}",0.0,,True

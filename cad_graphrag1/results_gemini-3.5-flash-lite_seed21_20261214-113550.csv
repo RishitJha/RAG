@@ -1,0 +1,5 @@
+qid,qtype,tmpl,method,run,gold,pred,correct,valid,route,query,seconds,error,cached
+Q001,lookup,max_hole_dia,sql,0,11.0,11.0,True,True,,"SELECT MAX(diameter) FROM features WHERE part_id = 'P016' AND type IN ('through_hole', 'blind_hole')",2.25,,False
+Q001,lookup,max_hole_dia,tools,0,11.0,None,False,False,,,0.0,'tools',False
+Q002,lookup,max_hole_dia,sql,0,6.6,6.6,True,True,,"SELECT MAX(diameter) FROM features WHERE part_id = 'P014' AND type IN ('through_hole', 'blind_hole')",3.36,,False
+Q002,lookup,max_hole_dia,tools,0,6.6,None,False,False,,,0.0,'tools',False

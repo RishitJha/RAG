@@ -1,0 +1,3 @@
+qid,qtype,tmpl,method,run,gold,pred,correct,valid,route,query,seconds,error,cached
+Q001,lookup,max_hole_dia,tools,0,11.0,11.0,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P016""}}",6.11,,False
+Q002,lookup,max_hole_dia,tools,0,6.6,6.6,True,True,,"{""tool"": ""max_hole_diameter"", ""args"": {""part_id"": ""P014""}}",4.64,,False

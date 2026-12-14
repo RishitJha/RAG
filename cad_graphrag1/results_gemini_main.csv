@@ -1,0 +1,659 @@
+qid,qtype,tmpl,method,run,gold,pred,correct,valid,route,query,seconds,error,cached
+Q001,lookup,max_hole_dia,text_rag,0,11.0,"11.0}
+```",True,,,,1.06,,False
+Q001,lookup,max_hole_dia,cypher,0,11.0,11.0,True,True,,"MATCH (:Part {id:'P016'})-[:HAS_FEATURE]->(f:Feature)
+WHERE f.type IN ['through_hole', 'blind_hole']
+RETURN max(f.diameter)",5.16,,False
+Q001,lookup,max_hole_dia,sql,0,11.0,11.0,True,True,,"SELECT MAX(diameter) FROM features WHERE part_id = 'P016' AND type IN ('through_hole', 'blind_hole')",0.0,,True
+Q001,lookup,max_hole_dia,router,0,11.0,11.0,True,True,sql,"SELECT MAX(diameter) FROM features WHERE part_id = 'P016' AND type IN ('through_hole', 'blind_hole')",4.98,,True
+Q002,lookup,max_hole_dia,text_rag,0,6.6,"6.6}
+```",True,,,,5.24,,False
+Q002,lookup,max_hole_dia,cypher,0,6.6,6.6,True,True,,"MATCH (:Part {id:'P014'})-[:HAS_FEATURE]->(f:Feature)
+WHERE f.type IN ['through_hole', 'blind_hole']
+RETURN max(f.diameter)",4.78,,False
+Q002,lookup,max_hole_dia,sql,0,6.6,6.6,True,True,,"SELECT MAX(diameter) FROM features WHERE part_id = 'P014' AND type IN ('through_hole', 'blind_hole')",0.0,,True
+Q002,lookup,max_hole_dia,router,0,6.6,6.6,True,True,sql,"SELECT MAX(diameter) FROM features WHERE part_id = 'P014' AND type IN ('through_hole', 'blind_hole')",4.82,,True
+Q003,lookup,max_hole_dia,text_rag,0,20.0,"20.0}
+```",True,,,,4.62,,False
+Q003,lookup,max_hole_dia,cypher,0,20.0,20.0,True,True,,"MATCH (p:Part {id:'P018'})-[:HAS_FEATURE]->(f:Feature)
+WHERE f.type IN ['through_hole', 'blind_hole']
+RETURN max(f.diameter)",4.94,,False
+Q003,lookup,max_hole_dia,sql,0,20.0,20.0,True,True,,"SELECT MAX(diameter) FROM features WHERE part_id = 'P018' AND type IN ('through_hole', 'blind_hole')",5.6,,False
+Q003,lookup,max_hole_dia,router,0,20.0,20.0,True,True,sql,"SELECT MAX(diameter) FROM features WHERE part_id = 'P018' AND type IN ('through_hole', 'blind_hole')",4.63,,True
+Q004,lookup,max_hole_dia,text_rag,0,40.0,"3.3}
+```",False,,,,4.68,,False
+Q004,lookup,max_hole_dia,cypher,0,40.0,40.0,True,True,,"MATCH (:Part {id:'P022'})-[:HAS_FEATURE]->(f:Feature)
+WHERE f.type IN ['through_hole', 'blind_hole']
+RETURN max(f.diameter)",5.87,,False
+Q004,lookup,max_hole_dia,sql,0,40.0,40.0,True,True,,"SELECT MAX(diameter) FROM features WHERE part_id = 'P022' AND type IN ('through_hole', 'blind_hole')",5.04,,False
+Q004,lookup,max_hole_dia,router,0,40.0,40.0,True,True,sql,"SELECT MAX(diameter) FROM features WHERE part_id = 'P022' AND type IN ('through_hole', 'blind_hole')",4.52,,True
+Q005,lookup,max_hole_dia,text_rag,0,9.0,"9.0}
+```",True,,,,4.7,,False
+Q005,lookup,max_hole_dia,cypher,0,9.0,9.0,True,True,,"MATCH (:Part {id:'P025'})-[:HAS_FEATURE]->(f:Feature)
+WHERE f.type IN ['through_hole', 'blind_hole']
+RETURN max(f.diameter)",5.28,,False
+Q005,lookup,max_hole_dia,sql,0,9.0,9.0,True,True,,"SELECT MAX(diameter) FROM features WHERE part_id = 'P025' AND type IN ('through_hole', 'blind_hole')",7.36,,False
+Q005,lookup,max_hole_dia,router,0,9.0,9.0,True,True,sql,"SELECT MAX(diameter) FROM features WHERE part_id = 'P025' AND type IN ('through_hole', 'blind_hole')",3.82,,True
+Q006,lookup,max_hole_dia,text_rag,0,8.5,"8.5}
+```",True,,,,4.66,,False
+Q006,lookup,max_hole_dia,cypher,0,8.5,8.5,True,True,,"MATCH (:Part {id:'P013'})-[:HAS_FEATURE]->(f:Feature)
+WHERE f.type IN ['through_hole', 'blind_hole']
+RETURN max(f.diameter)",4.24,,False
+Q006,lookup,max_hole_dia,sql,0,8.5,8.5,True,True,,"SELECT MAX(diameter) FROM features WHERE part_id = 'P013' AND type IN ('through_hole', 'blind_hole')",5.25,,False
+Q006,lookup,max_hole_dia,router,0,8.5,8.5,True,True,sql,"SELECT MAX(diameter) FROM features WHERE part_id = 'P013' AND type IN ('through_hole', 'blind_hole')",4.59,,True
+Q007,lookup,max_hole_dia,text_rag,0,6.8,"6.8}
+```",True,,,,5.94,,False
+Q007,lookup,max_hole_dia,cypher,0,6.8,6.8,True,True,,"MATCH (p:Part {id:'P029'})-[:HAS_FEATURE]->(f:Feature)
+WHERE f.type IN ['through_hole', 'blind_hole']
+RETURN max(f.diameter)",4.8,,False
+Q007,lookup,max_hole_dia,sql,0,6.8,6.8,True,True,,"SELECT MAX(diameter) FROM features WHERE part_id = 'P029' AND type IN ('through_hole', 'blind_hole')",3.91,,False
+Q007,lookup,max_hole_dia,router,0,6.8,6.8,True,True,sql,"SELECT MAX(diameter) FROM features WHERE part_id = 'P029' AND type IN ('through_hole', 'blind_hole')",5.07,,True
+Q008,lookup,max_hole_dia,text_rag,0,5.0,"5.0}
+```",True,,,,5.14,,False
+Q008,lookup,max_hole_dia,cypher,0,5.0,5.0,True,True,,"MATCH (:Part {id:'P026'})-[:HAS_FEATURE]->(f:Feature)
+WHERE f.type IN ['through_hole', 'blind_hole']
+RETURN max(f.diameter)",4.98,,False
+Q008,lookup,max_hole_dia,sql,0,5.0,5.0,True,True,,"SELECT MAX(diameter) FROM features WHERE part_id = 'P026' AND type IN ('through_hole', 'blind_hole')",4.89,,False
+Q008,lookup,max_hole_dia,router,0,5.0,5.0,True,True,sql,"SELECT MAX(diameter) FROM features WHERE part_id = 'P026' AND type IN ('through_hole', 'blind_hole')",4.99,,True
+Q009,lookup,max_hole_dia,text_rag,0,40.0,"11.0}
+```",False,,,,5.07,,False
+Q009,lookup,max_hole_dia,cypher,0,40.0,40.0,True,True,,"MATCH (:Part {id:'P027'})-[:HAS_FEATURE]->(f:Feature)
+WHERE f.type IN ['through_hole', 'blind_hole']
+RETURN max(f.diameter)",5.32,,False
+Q009,lookup,max_hole_dia,sql,0,40.0,40.0,True,True,,SELECT MAX(diameter) FROM features WHERE part_id = 'P027' AND (type = 'blind_hole' OR type = 'through_hole'),6.73,,False
+Q009,lookup,max_hole_dia,router,0,40.0,40.0,True,True,sql,SELECT MAX(diameter) FROM features WHERE part_id = 'P027' AND (type = 'blind_hole' OR type = 'through_hole'),3.01,,True
+Q010,lookup,max_hole_dia,text_rag,0,5.0,"5.0}
+```",True,,,,5.27,,False
+Q010,lookup,max_hole_dia,cypher,0,5.0,5.0,True,True,,"MATCH (:Part {id:'P007'})-[:HAS_FEATURE]->(f:Feature)
+WHERE f.type IN ['through_hole', 'blind_hole']
+RETURN max(f.diameter)",7.4,,False
+Q010,lookup,max_hole_dia,sql,0,5.0,5.0,True,True,,"SELECT MAX(diameter) FROM features WHERE part_id = 'P007' AND type IN ('through_hole', 'blind_hole')",3.66,,False
+Q010,lookup,max_hole_dia,router,0,5.0,5.0,True,True,sql,"SELECT MAX(diameter) FROM features WHERE part_id = 'P007' AND type IN ('through_hole', 'blind_hole')",4.72,,True
+Q011,lookup,pocket_depth,text_rag,0,5.0,"5.0}
+```",True,,,,5.56,,False
+Q011,lookup,pocket_depth,cypher,0,5.0,5.0,True,True,,MATCH (:Part {id:'P009'})-[:HAS_FEATURE]->(f:Feature {type:'pocket'}) RETURN f.depth,3.21,,False
+Q011,lookup,pocket_depth,sql,0,5.0,5.0,True,True,,SELECT depth FROM features WHERE part_id = 'P009' AND type = 'pocket',5.02,,False
+Q011,lookup,pocket_depth,router,0,5.0,5.0,True,True,sql,SELECT depth FROM features WHERE part_id = 'P009' AND type = 'pocket',5.27,,True
+Q012,lookup,pocket_depth,text_rag,0,6.0,"6.0}
+```",True,,,,4.75,,False
+Q012,lookup,pocket_depth,cypher,0,6.0,6.0,True,True,,MATCH (:Part {id:'P026'})-[:HAS_FEATURE]->(f:Feature {type:'pocket'}) RETURN f.depth,4.99,,False
+Q012,lookup,pocket_depth,sql,0,6.0,6.0,True,True,,SELECT depth FROM features WHERE part_id = 'P026' AND type = 'pocket',5.07,,False
+Q012,lookup,pocket_depth,router,0,6.0,6.0,True,True,sql,SELECT depth FROM features WHERE part_id = 'P026' AND type = 'pocket',5.41,,True
+Q013,lookup,pocket_depth,text_rag,0,4.0,"4.0}
+```",True,,,,4.68,,False
+Q013,lookup,pocket_depth,cypher,0,4.0,4.0,True,True,,MATCH (:Part {id:'P029'})-[:HAS_FEATURE]->(f:Feature {type:'pocket'}) RETURN f.depth,5.01,,False
+Q013,lookup,pocket_depth,sql,0,4.0,4.0,True,True,,SELECT depth FROM features WHERE part_id = 'P029' AND type = 'pocket',4.92,,False
+Q013,lookup,pocket_depth,router,0,4.0,4.0,True,True,sql,SELECT depth FROM features WHERE part_id = 'P029' AND type = 'pocket',5.57,,True
+Q014,lookup,pocket_depth,text_rag,0,3.0,"3.0}
+```",True,,,,4.56,,False
+Q014,lookup,pocket_depth,cypher,0,3.0,3.0,True,True,,MATCH (:Part {id:'P023'})-[:HAS_FEATURE]->(f:Feature {type:'pocket'}) RETURN f.depth,5.18,,False
+Q014,lookup,pocket_depth,sql,0,3.0,3.0,True,True,,SELECT depth FROM features WHERE part_id = 'P023' AND type = 'pocket',4.49,,False
+Q014,lookup,pocket_depth,router,0,3.0,3.0,True,True,sql,SELECT depth FROM features WHERE part_id = 'P023' AND type = 'pocket',4.99,,True
+Q015,lookup,pocket_depth,text_rag,0,4.0,"4.0}
+```",True,,,,5.63,,False
+Q015,lookup,pocket_depth,cypher,0,4.0,4.0,True,True,,MATCH (:Part {id:'P013'})-[:HAS_FEATURE]->(f:Feature {type:'pocket'}) RETURN f.depth,4.64,,False
+Q015,lookup,pocket_depth,sql,0,4.0,4.0,True,True,,SELECT depth FROM features WHERE part_id = 'P013' AND type = 'pocket',5.94,,False
+Q015,lookup,pocket_depth,router,0,4.0,4.0,True,True,sql,SELECT depth FROM features WHERE part_id = 'P013' AND type = 'pocket',5.27,,True
+Q016,lookup,pocket_depth,text_rag,0,6.0,"6.0}
+```",True,,,,4.33,,False
+Q016,lookup,pocket_depth,cypher,0,6.0,6.0,True,True,,MATCH (:Part {id:'P004'})-[:HAS_FEATURE]->(f:Feature {type:'pocket'}) RETURN f.depth,4.42,,False
+Q016,lookup,pocket_depth,sql,0,6.0,6.0,True,True,,SELECT depth FROM features WHERE part_id='P004' AND type='pocket',5.13,,False
+Q016,lookup,pocket_depth,router,0,6.0,6.0,True,True,sql,SELECT depth FROM features WHERE part_id='P004' AND type='pocket',5.37,,True
+Q017,lookup,pocket_depth,text_rag,0,8.0,"8.0}
+```",True,,,,4.47,,False
+Q017,lookup,pocket_depth,cypher,0,8.0,8.0,True,True,,MATCH (:Part {id:'P021'})-[:HAS_FEATURE]->(f:Feature {type:'pocket'}) RETURN f.depth,4.95,,False
+Q017,lookup,pocket_depth,sql,0,8.0,8.0,True,True,,SELECT depth FROM features WHERE part_id = 'P021' AND type = 'pocket',5.31,,False
+Q017,lookup,pocket_depth,router,0,8.0,8.0,True,True,sql,SELECT depth FROM features WHERE part_id = 'P021' AND type = 'pocket',4.57,,True
+Q018,lookup,pocket_depth,text_rag,0,4.0,"4.0}
+```",True,,,,5.31,,False
+Q018,lookup,pocket_depth,cypher,0,4.0,4.0,True,True,,MATCH (:Part {id:'P001'})-[:HAS_FEATURE]->(f:Feature {type:'pocket'}) RETURN f.depth,7.7,,False
+Q018,lookup,pocket_depth,sql,0,4.0,4.0,True,True,,SELECT depth FROM features WHERE part_id = 'P001' AND type = 'pocket',3.21,,False
+Q018,lookup,pocket_depth,router,0,4.0,4.0,True,True,sql,SELECT depth FROM features WHERE part_id = 'P001' AND type = 'pocket',3.91,,True
+Q019,lookup,pocket_depth,text_rag,0,3.0,"3.0}
+```",True,,,,5.86,,False
+Q019,lookup,pocket_depth,cypher,0,3.0,3.0,True,True,,MATCH (:Part {id:'P028'})-[:HAS_FEATURE]->(f:Feature {type:'pocket'}) RETURN f.depth,5.02,,False
+Q019,lookup,pocket_depth,sql,0,3.0,3.0,True,True,,SELECT depth FROM features WHERE part_id = 'P028' AND type = 'pocket',4.58,,False
+Q019,lookup,pocket_depth,router,0,3.0,3.0,True,True,sql,SELECT depth FROM features WHERE part_id = 'P028' AND type = 'pocket',4.42,,True
+Q020,lookup,pocket_depth,text_rag,0,4.0,"4.0}
+```",True,,,,5.12,,False
+Q020,lookup,pocket_depth,cypher,0,4.0,4.0,True,True,,MATCH (:Part {id:'P003'})-[:HAS_FEATURE]->(f:Feature {type:'pocket'}) RETURN f.depth,4.85,,False
+Q020,lookup,pocket_depth,sql,0,4.0,4.0,True,True,,SELECT depth FROM features WHERE part_id = 'P003' AND type = 'pocket',5.13,,False
+Q020,lookup,pocket_depth,router,0,4.0,4.0,True,True,sql,SELECT depth FROM features WHERE part_id = 'P003' AND type = 'pocket',4.99,,True
+Q021,lookup,material,text_rag,0,Steel AISI 1045,"""Steel AISI 1045""}
+```",True,,,,5.95,,False
+Q021,lookup,material,cypher,0,Steel AISI 1045,Steel AISI 1045,True,True,,MATCH (:Part {id:'P026'})-[:MADE_OF]->(m:Material) RETURN m.name,4.37,,False
+Q021,lookup,material,sql,0,Steel AISI 1045,Steel AISI 1045,True,True,,SELECT material FROM parts WHERE id = 'P026',5.68,,False
+Q021,lookup,material,router,0,Steel AISI 1045,Steel AISI 1045,True,True,sql,SELECT material FROM parts WHERE id = 'P026',5.5,,True
+Q022,lookup,material,text_rag,0,Aluminum 6061,"""Aluminum 6061""}
+```",True,,,,3.57,,False
+Q022,lookup,material,cypher,0,Aluminum 6061,Aluminum 6061,True,True,,MATCH (p:Part {id:'P001'})-[:MADE_OF]->(m:Material) RETURN m.name,5.69,,False
+Q022,lookup,material,sql,0,Aluminum 6061,Aluminum 6061,True,True,,SELECT material FROM parts WHERE id = 'P001',4.28,,False
+Q022,lookup,material,router,0,Aluminum 6061,Aluminum 6061,True,True,sql,SELECT material FROM parts WHERE id = 'P001',4.82,,True
+Q023,lookup,material,text_rag,0,Aluminum 6061,"""Aluminum 6061""}
+```",True,,,,5.34,,False
+Q023,lookup,material,cypher,0,Aluminum 6061,Aluminum 6061,True,True,,MATCH (:Part {id:'P027'})-[:MADE_OF]->(m:Material) RETURN m.name,5.27,,False
+Q023,lookup,material,sql,0,Aluminum 6061,Aluminum 6061,True,True,,SELECT material FROM parts WHERE id='P027',4.65,,False
+Q023,lookup,material,router,0,Aluminum 6061,Aluminum 6061,True,True,sql,SELECT material FROM parts WHERE id='P027',6.31,,True
+Q024,lookup,material,text_rag,0,Steel AISI 1045,"""Steel AISI 1045""}
+```",True,,,,3.53,,False
+Q024,lookup,material,cypher,0,Steel AISI 1045,Steel AISI 1045,True,True,,MATCH (:Part {id:'P004'})-[:MADE_OF]->(m:Material) RETURN m.name,5.67,,False
+Q024,lookup,material,sql,0,Steel AISI 1045,Steel AISI 1045,True,True,,SELECT material FROM parts WHERE id='P004',5.02,,False
+Q024,lookup,material,router,0,Steel AISI 1045,Steel AISI 1045,True,True,sql,SELECT material FROM parts WHERE id='P004',4.69,,True
+Q025,lookup,material,text_rag,0,Stainless Steel 304,"""Stainless Steel 304""}
+```",True,,,,5.31,,False
+Q025,lookup,material,cypher,0,Stainless Steel 304,Stainless Steel 304,True,True,,MATCH (p:Part {id:'P018'})-[:MADE_OF]->(m:Material) RETURN m.name,4.63,,False
+Q025,lookup,material,sql,0,Stainless Steel 304,Stainless Steel 304,True,True,,SELECT material FROM parts WHERE id='P018',4.8,,False
+Q025,lookup,material,router,0,Stainless Steel 304,Stainless Steel 304,True,True,sql,SELECT material FROM parts WHERE id='P018',4.85,,True
+Q026,lookup,material,text_rag,0,Steel AISI 1045,"""Steel AISI 1045""}
+```",True,,,,5.6,,False
+Q026,lookup,material,cypher,0,Steel AISI 1045,Steel AISI 1045,True,True,,MATCH (p:Part {id:'P012'})-[:MADE_OF]->(m:Material) RETURN m.name,4.73,,False
+Q026,lookup,material,sql,0,Steel AISI 1045,Steel AISI 1045,True,True,,SELECT material FROM parts WHERE id='P012',5.2,,False
+Q026,lookup,material,router,0,Steel AISI 1045,Steel AISI 1045,True,True,sql,SELECT material FROM parts WHERE id='P012',4.85,,True
+Q027,lookup,material,text_rag,0,Aluminum 6061,"""Aluminum 6061""",True,,,,5.0,,False
+Q027,lookup,material,cypher,0,Aluminum 6061,Aluminum 6061,True,True,,MATCH (:Part {id:'P008'})-[:MADE_OF]->(m:Material) RETURN m.name,5.84,,False
+Q027,lookup,material,sql,0,Aluminum 6061,Aluminum 6061,True,True,,SELECT material FROM parts WHERE id = 'P008',4.29,,False
+Q027,lookup,material,router,0,Aluminum 6061,Aluminum 6061,True,True,sql,SELECT material FROM parts WHERE id = 'P008',4.6,,True
+Q028,lookup,material,text_rag,0,Aluminum 6061,"""Aluminum 6061""}
+```",True,,,,8.31,,False
+Q028,lookup,material,cypher,0,Aluminum 6061,Aluminum 6061,True,True,,MATCH (:Part {id:'P003'})-[:MADE_OF]->(m:Material) RETURN m.name,6.11,,False
+Q028,lookup,material,sql,0,Aluminum 6061,Aluminum 6061,True,True,,SELECT material FROM parts WHERE id='P003',5.11,,False
+Q028,lookup,material,router,0,Aluminum 6061,Aluminum 6061,True,True,sql,SELECT material FROM parts WHERE id='P003',0.91,,True
+Q029,lookup,material,text_rag,0,Aluminum 6061,"""Aluminum 6061""}
+```",True,,,,5.05,,False
+Q029,lookup,material,cypher,0,Aluminum 6061,Aluminum 6061,True,True,,MATCH (p:Part {id:'P029'})-[:MADE_OF]->(m:Material) RETURN m.name,5.62,,False
+Q029,lookup,material,sql,0,Aluminum 6061,Aluminum 6061,True,True,,SELECT material FROM parts WHERE id = 'P029',4.45,,False
+Q029,lookup,material,router,0,Aluminum 6061,Aluminum 6061,True,True,sql,SELECT material FROM parts WHERE id = 'P029',4.53,,True
+Q030,lookup,material,text_rag,0,Aluminum 6061,"""Aluminum 6061""}
+```",True,,,,6.76,,False
+Q030,lookup,material,cypher,0,Aluminum 6061,Aluminum 6061,True,True,,MATCH (p:Part {id:'P007'})-[:MADE_OF]->(m:Material) RETURN m.name,4.29,,False
+Q030,lookup,material,sql,0,Aluminum 6061,Aluminum 6061,True,True,,SELECT material FROM parts WHERE id='P007',3.98,,False
+Q030,lookup,material,router,0,Aluminum 6061,Aluminum 6061,True,True,sql,SELECT material FROM parts WHERE id='P007',5.38,,True
+Q031,aggregate,count_through,text_rag,0,5,"5}
+```",True,,,,6.04,,False
+Q031,aggregate,count_through,cypher,0,5,5,True,True,,MATCH (:Part {id:'P005'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),5.78,,False
+Q031,aggregate,count_through,sql,0,5,5,True,True,,SELECT COUNT(*) FROM features WHERE part_id = 'P005' AND type = 'through_hole',3.37,,False
+Q031,aggregate,count_through,router,0,5,5,True,True,sql,SELECT COUNT(*) FROM features WHERE part_id = 'P005' AND type = 'through_hole',4.8,,True
+Q032,aggregate,count_through,text_rag,0,4,"4}
+```",True,,,,4.78,,False
+Q032,aggregate,count_through,cypher,0,4,4,True,True,,MATCH (:Part {id:'P029'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),5.23,,False
+Q032,aggregate,count_through,sql,0,4,4,True,True,,SELECT COUNT(*) FROM features WHERE part_id = 'P029' AND type = 'through_hole',5.52,,False
+Q032,aggregate,count_through,router,0,4,4,True,True,sql,SELECT COUNT(*) FROM features WHERE part_id = 'P029' AND type = 'through_hole',4.28,,True
+Q033,aggregate,count_through,text_rag,0,9,"5}
+```",False,,,,7.34,,False
+Q033,aggregate,count_through,cypher,0,9,9,True,True,,MATCH (:Part {id:'P006'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),6.39,,False
+Q033,aggregate,count_through,sql,0,9,9,True,True,,SELECT COUNT(*) FROM features WHERE part_id = 'P006' AND type = 'through_hole',1.29,,False
+Q033,aggregate,count_through,router,0,9,9,True,True,sql,SELECT COUNT(*) FROM features WHERE part_id = 'P006' AND type = 'through_hole',7.51,,True
+Q034,aggregate,count_through,text_rag,0,4,"4}
+```",True,,,,2.44,,False
+Q034,aggregate,count_through,cypher,0,4,4,True,True,,MATCH (:Part {id:'P002'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),5.38,,False
+Q034,aggregate,count_through,sql,0,4,4,True,True,,SELECT COUNT(*) FROM features WHERE part_id = 'P002' AND type = 'through_hole',5.0,,False
+Q034,aggregate,count_through,router,0,4,4,True,True,sql,SELECT COUNT(*) FROM features WHERE part_id = 'P002' AND type = 'through_hole',8.8,,True
+Q035,aggregate,count_through,text_rag,0,7,"5}
+```",False,,,,4.45,,False
+Q035,aggregate,count_through,cypher,0,7,7,True,True,,MATCH (:Part {id:'P030'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),1.29,,False
+Q035,aggregate,count_through,sql,0,7,7,True,True,,SELECT COUNT(*) FROM features WHERE part_id = 'P030' AND type = 'through_hole',5.25,,False
+Q035,aggregate,count_through,router,0,7,7,True,True,sql,SELECT COUNT(*) FROM features WHERE part_id = 'P030' AND type = 'through_hole',4.74,,True
+Q036,aggregate,count_through,text_rag,0,4,"4}
+```",True,,,,8.8,,False
+Q036,aggregate,count_through,cypher,0,4,4,True,True,,MATCH (:Part {id:'P008'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),1.48,,False
+Q036,aggregate,count_through,sql,0,4,4,True,True,,SELECT COUNT(*) FROM features WHERE part_id = 'P008' AND type = 'through_hole',5.0,,False
+Q036,aggregate,count_through,router,0,4,4,True,True,sql,SELECT COUNT(*) FROM features WHERE part_id = 'P008' AND type = 'through_hole',4.56,,True
+Q037,aggregate,count_through,text_rag,0,0,"0}
+```",True,,,,5.59,,False
+Q037,aggregate,count_through,cypher,0,0,0,True,True,,MATCH (:Part {id:'P023'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),4.62,,False
+Q037,aggregate,count_through,sql,0,0,0,True,True,,SELECT COUNT(*) FROM features WHERE part_id = 'P023' AND type = 'through_hole',4.96,,False
+Q037,aggregate,count_through,router,0,0,0,True,True,sql,SELECT COUNT(*) FROM features WHERE part_id = 'P023' AND type = 'through_hole',5.48,,True
+Q038,aggregate,count_through,text_rag,0,2,"2}
+```",True,,,,4.53,,False
+Q038,aggregate,count_through,cypher,0,2,2,True,True,,MATCH (:Part {id:'P021'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),5.39,,False
+Q038,aggregate,count_through,sql,0,2,2,True,True,,SELECT COUNT(*) FROM features WHERE part_id = 'P021' AND type = 'through_hole',6.52,,False
+Q038,aggregate,count_through,router,0,2,2,True,True,sql,SELECT COUNT(*) FROM features WHERE part_id = 'P021' AND type = 'through_hole',2.93,,True
+Q039,aggregate,count_through,text_rag,0,2,"2}
+```",True,,,,4.94,,False
+Q039,aggregate,count_through,cypher,0,2,2,True,True,,MATCH (:Part {id:'P011'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),5.38,,False
+Q039,aggregate,count_through,sql,0,2,2,True,True,,SELECT COUNT(*) FROM features WHERE part_id = 'P011' AND type = 'through_hole',6.86,,False
+Q039,aggregate,count_through,router,0,2,2,True,True,sql,SELECT COUNT(*) FROM features WHERE part_id = 'P011' AND type = 'through_hole',2.97,,True
+Q040,aggregate,count_through,text_rag,0,2,"2}
+```",True,,,,5.06,,False
+Q040,aggregate,count_through,cypher,0,2,2,True,True,,MATCH (:Part {id:'P009'})-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),5.78,,False
+Q040,aggregate,count_through,sql,0,2,2,True,True,,SELECT COUNT(*) FROM features WHERE part_id = 'P009' AND type = 'through_hole',4.42,,False
+Q040,aggregate,count_through,router,0,2,2,True,True,sql,SELECT COUNT(*) FROM features WHERE part_id = 'P009' AND type = 'through_hole',4.6,,True
+Q041,aggregate,parts_with_blind,text_rag,0,12,"[""P029"", ""P028"", ""P026"", ""P025"", ""P023""]}
+```",False,,,,5.22,,False
+Q041,aggregate,parts_with_blind,cypher,0,12,12,True,True,,"MATCH (p:Part)
+WHERE exists {
+  MATCH (p)-[:HAS_FEATURE]->(:Feature {type:'blind_hole'})
+}
+RETURN count(p)",5.18,,False
+Q041,aggregate,parts_with_blind,sql,0,12,12,True,True,,SELECT COUNT(DISTINCT part_id) FROM features WHERE type = 'blind_hole',29.22,,False
+Q041,aggregate,parts_with_blind,router,0,12,12,True,True,sql,SELECT COUNT(DISTINCT part_id) FROM features WHERE type = 'blind_hole',1.87,,True
+Q042,aggregate,through_by_material,text_rag,0,56,"0}
+```",False,,,,4.39,,False
+Q042,aggregate,through_by_material,cypher,0,56,56,True,True,,MATCH (:Material {name:'Aluminum 6061'})<-[:MADE_OF]-(p:Part)-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),4.55,,False
+Q042,aggregate,through_by_material,sql,0,56,56,True,True,,SELECT COUNT(*) FROM features AS f JOIN parts AS p ON f.part_id = p.id WHERE f.type = 'through_hole' AND p.material = 'Aluminum 6061',5.88,,False
+Q042,aggregate,through_by_material,router,0,56,56,True,True,sql,SELECT COUNT(*) FROM features AS f JOIN parts AS p ON f.part_id = p.id WHERE f.type = 'through_hole' AND p.material = 'Aluminum 6061',4.31,,True
+Q043,aggregate,through_by_material,text_rag,0,37,"0}
+```",False,,,,5.06,,False
+Q043,aggregate,through_by_material,cypher,0,37,37,True,True,,MATCH (:Material {name:'Steel AISI 1045'})<-[:MADE_OF]-(:Part)-[:HAS_FEATURE]->(f:Feature {type:'through_hole'}) RETURN count(f),4.9,,False
+Q043,aggregate,through_by_material,sql,0,37,37,True,True,,SELECT COUNT(*) FROM features AS f JOIN parts AS p ON f.part_id = p.id WHERE f.type = 'through_hole' AND p.material = 'Steel AISI 1045',4.8,,False
+Q043,aggregate,through_by_material,router,0,37,37,True,True,sql,SELECT COUNT(*) FROM features AS f JOIN parts AS p ON f.part_id = p.id WHERE f.type = 'through_hole' AND p.material = 'Steel AISI 1045',5.0,,True
+Q044,aggregate,through_by_material,text_rag,0,45,"0}
+```",False,,,,4.77,,False
+Q044,aggregate,through_by_material,cypher,0,45,45,True,True,,"MATCH (:Material {name:'Stainless Steel 304'})<-[:MADE_OF]-(p:Part)-[:HAS_FEATURE]->(f:Feature {type:'through_hole'})
+RETURN count(f)",5.32,,False
+Q044,aggregate,through_by_material,sql,0,45,45,True,True,,SELECT COUNT(*) FROM features AS f JOIN parts AS p ON f.part_id = p.id WHERE f.type = 'through_hole' AND p.material = 'Stainless Steel 304',5.68,,False
+Q044,aggregate,through_by_material,router,0,45,45,True,True,sql,SELECT COUNT(*) FROM features AS f JOIN parts AS p ON f.part_id = p.id WHERE f.type = 'through_hole' AND p.material = 'Stainless Steel 304',5.33,,True
+Q045,topology,concave_pairs,text_rag,0,0,"null}
+```",False,,,,3.81,,False
+Q045,topology,concave_pairs,cypher,0,0,0,True,True,,"MATCH (:Part {id:'P027'})-[:HAS_FACE]->(f1:Face)-[r:ADJACENT_TO {convexity:'concave'}]-(f2:Face)
+RETURN count(r) / 2",5.1,,False
+Q045,topology,concave_pairs,sql,0,0,0,True,True,,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P027' AND convexity = 'concave',5.11,,False
+Q045,topology,concave_pairs,router,0,0,0,True,True,sql,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P027' AND convexity = 'concave',4.81,,True
+Q046,topology,concave_pairs,text_rag,0,0,"null}
+```",False,,,,5.18,,False
+Q046,topology,concave_pairs,cypher,0,0,0,True,True,,"MATCH (:Part {id:'P019'})-[:HAS_FACE]->(f1:Face)-[r:ADJACENT_TO {convexity:'concave'}]-(f2:Face)
+RETURN count(r)",5.6,,False
+Q046,topology,concave_pairs,sql,0,0,0,True,True,,SELECT COUNT(*) FROM face_adjacency WHERE part_id='P019' AND convexity='concave',4.46,,False
+Q046,topology,concave_pairs,router,0,0,0,True,True,sql,SELECT COUNT(*) FROM face_adjacency WHERE part_id='P019' AND convexity='concave',4.76,,True
+Q047,topology,concave_pairs,text_rag,0,10,"null}
+```",False,,,,5.02,,False
+Q047,topology,concave_pairs,cypher,0,10,10,True,True,,"MATCH (p:Part {id:'P026'})-[:HAS_FACE]->(f1:Face)-[r:ADJACENT_TO {convexity:'concave'}]-(f2:Face)<-[:HAS_FACE]-(p)
+RETURN count(r) / 2",5.24,,False
+Q047,topology,concave_pairs,sql,0,10,10,True,True,,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P026' AND convexity = 'concave',9.39,,False
+Q047,topology,concave_pairs,router,0,10,10,True,True,sql,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P026' AND convexity = 'concave',0.69,,True
+Q048,topology,concave_pairs,text_rag,0,1,"""Information not available""}
+```",False,,,,5.9,,False
+Q048,topology,concave_pairs,cypher,0,1,2,False,True,,"MATCH (:Part {id:'P025'})-[:HAS_FACE]->(f1:Face)-[r:ADJACENT_TO {convexity:'concave'}]-(f2:Face)
+RETURN count(r)",4.23,,False
+Q048,topology,concave_pairs,sql,0,1,1,True,True,,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P025' AND convexity = 'concave',5.49,,False
+Q048,topology,concave_pairs,router,0,1,1,True,True,sql,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P025' AND convexity = 'concave',10.95,,True
+Q049,topology,concave_pairs,text_rag,0,1,"null}
+```",False,,,,0.81,,False
+Q049,topology,concave_pairs,cypher,0,1,1,True,True,,"MATCH (:Part {id:'P014'})-[:HAS_FACE]->(a:Face)-[r:ADJACENT_TO {convexity:'concave'}]-(b:Face)
+RETURN count(DISTINCT r)",4.96,,False
+Q049,topology,concave_pairs,sql,0,1,1,True,True,,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P014' AND convexity = 'concave',4.87,,False
+Q049,topology,concave_pairs,router,0,1,1,True,True,sql,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P014' AND convexity = 'concave',5.08,,True
+Q050,topology,concave_pairs,text_rag,0,9,"null}
+```",False,,,,4.98,,False
+Q050,topology,concave_pairs,cypher,0,9,18,False,True,,"MATCH (:Part {id:'P009'})-[:HAS_FACE]->(f1:Face)-[r:ADJACENT_TO {convexity:'concave'}]-(f2:Face)
+RETURN count(r)",5.2,,False
+Q050,topology,concave_pairs,sql,0,9,9,True,True,,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P009' AND convexity = 'concave',4.86,,False
+Q050,topology,concave_pairs,router,0,9,9,True,True,sql,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P009' AND convexity = 'concave',4.75,,True
+Q051,topology,concave_pairs,text_rag,0,9,"null}
+```",False,,,,5.41,,False
+Q051,topology,concave_pairs,cypher,0,9,18,False,True,,"MATCH (p:Part {id:'P029'})-[:HAS_FACE]->(f1:Face)-[r:ADJACENT_TO]-(f2:Face)
+WHERE r.convexity = 'concave'
+RETURN count(DISTINCT [f1, f2])",9.83,,False
+Q051,topology,concave_pairs,sql,0,9,9,True,True,,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P029' AND convexity = 'concave',4.95,,False
+Q051,topology,concave_pairs,router,0,9,9,True,True,sql,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P029' AND convexity = 'concave',5.08,,True
+Q052,topology,concave_pairs,text_rag,0,0,"null}
+```",False,,,,4.86,,False
+Q052,topology,concave_pairs,cypher,0,0,0,True,True,,"MATCH (:Part {id:'P022'})-[:HAS_FACE]->(a:Face)-[r:ADJACENT_TO {convexity:'concave'}]-(b:Face)
+RETURN count(DISTINCT r)",5.17,,False
+Q052,topology,concave_pairs,sql,0,0,0,True,True,,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P022' AND convexity = 'concave',5.04,,False
+Q052,topology,concave_pairs,router,0,0,0,True,True,sql,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P022' AND convexity = 'concave',10.9,,True
+Q053,topology,concave_pairs,text_rag,0,2,"""Information not available in the context.""}
+```",False,,,,0.74,,False
+Q053,topology,concave_pairs,cypher,0,2,2,True,True,,"MATCH (:Part {id:'P008'})-[:HAS_FACE]->(f1:Face)-[r:ADJACENT_TO {convexity:'concave'}]-(f2:Face)
+RETURN count(DISTINCT r)",6.95,,False
+Q053,topology,concave_pairs,sql,0,2,2,True,True,,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P008' AND convexity = 'concave',3.64,,False
+Q053,topology,concave_pairs,router,0,2,2,True,True,sql,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P008' AND convexity = 'concave',4.29,,True
+Q054,topology,concave_pairs,text_rag,0,0,null,False,,,,5.45,,False
+Q054,topology,concave_pairs,cypher,0,0,0,True,True,,"MATCH (:Part {id:'P010'})-[:HAS_FACE]->(f1:Face)-[r:ADJACENT_TO]-(f2:Face)
+WHERE r.convexity = 'concave'
+RETURN count(r) / 2",10.59,,False
+Q054,topology,concave_pairs,sql,0,0,0,True,True,,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P010' AND convexity = 'concave',0.72,,False
+Q054,topology,concave_pairs,router,0,0,0,True,True,sql,SELECT COUNT(*) FROM face_adjacency WHERE part_id = 'P010' AND convexity = 'concave',5.58,,True
+Q055,topology,faces_next_to_cyl,text_rag,0,2,"""Information not available""}
+```",False,,,,4.59,,False
+Q055,topology,faces_next_to_cyl,cypher,0,2,2,True,True,,"MATCH (p:Part {id:'P005'})-[:HAS_FACE]->(f:Face)
+WHERE EXISTS {
+  MATCH (f)-[:ADJACENT_TO]-(adj:Face {surface:'CYLINDER'})
+}
+RETURN count(f)",10.19,,False
+Q055,topology,faces_next_to_cyl,sql,0,2,2,True,True,,"WITH neighbors AS (
+  SELECT part_id, face_a AS face_id, face_b AS neighbor_id FROM face_adjacency
+  UNION ALL
+  SELECT part_id, face_b AS face_id, face_a AS neighbor_id FROM face_adjacency
+)
+SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN neighbors n ON f.id = n.face_id AND f.part_id = n.part_id
+JOIN faces nf ON n.neighbor_id = nf.id AND n.part_id = nf.part_id
+WHERE f.part_id = 'P005' AND nf.surface = 'CYLINDER'",5.01,,False
+Q055,topology,faces_next_to_cyl,router,0,2,2,True,True,sql,"WITH neighbors AS (
+  SELECT part_id, face_a AS face_id, face_b AS neighbor_id FROM face_adjacency
+  UNION ALL
+  SELECT part_id, face_b AS face_id, face_a AS neighbor_id FROM face_adjacency
+)
+SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN neighbors n ON f.id = n.face_id AND f.part_id = n.part_id
+JOIN faces nf ON n.neighbor_id = nf.id AND n.part_id = nf.part_id
+WHERE f.part_id = 'P005' AND nf.surface = 'CYLINDER'",4.57,,True
+Q056,topology,faces_next_to_cyl,text_rag,0,4,"""Information not available in the context.""}
+```",False,,,,4.99,,False
+Q056,topology,faces_next_to_cyl,cypher,0,4,4,True,True,,"MATCH (p:Part {id:'P008'})-[:HAS_FACE]->(f:Face)
+WHERE EXISTS {
+  MATCH (f)-[:ADJACENT_TO]-(adj:Face {surface:'CYLINDER'})
+}
+RETURN count(f)",5.11,,False
+Q056,topology,faces_next_to_cyl,sql,0,4,4,True,True,,"WITH neighbors AS (
+    SELECT part_id, face_a AS face_id, face_b AS neighbor_id FROM face_adjacency
+    UNION ALL
+    SELECT part_id, face_b AS face_id, face_a AS neighbor_id FROM face_adjacency
+)
+SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN neighbors n ON f.id = n.face_id
+JOIN faces n_face ON n.neighbor_id = n_face.id
+WHERE f.part_id = 'P008' AND n_face.surface = 'CYLINDER'",8.42,,False
+Q056,topology,faces_next_to_cyl,router,0,4,4,True,True,sql,"WITH neighbors AS (
+    SELECT part_id, face_a AS face_id, face_b AS neighbor_id FROM face_adjacency
+    UNION ALL
+    SELECT part_id, face_b AS face_id, face_a AS neighbor_id FROM face_adjacency
+)
+SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN neighbors n ON f.id = n.face_id
+JOIN faces n_face ON n.neighbor_id = n_face.id
+WHERE f.part_id = 'P008' AND n_face.surface = 'CYLINDER'",2.25,,True
+Q057,topology,faces_next_to_cyl,text_rag,0,2,"""Information not available in context.""",False,,,,4.12,,False
+Q057,topology,faces_next_to_cyl,cypher,0,2,2,True,True,,"MATCH (p:Part {id:'P018'})-[:HAS_FACE]->(f:Face)
+WHERE EXISTS {
+  MATCH (f)-[:ADJACENT_TO]-(nbr:Face {surface:'CYLINDER'})
+}
+RETURN count(f)",5.93,,False
+Q057,topology,faces_next_to_cyl,sql,0,2,2,True,True,,"WITH neighbors AS (
+    SELECT part_id, face_a AS face_id, face_b AS neighbor_id, convexity FROM face_adjacency
+    UNION ALL
+    SELECT part_id, face_b AS face_id, face_a AS neighbor_id, convexity FROM face_adjacency
+)
+SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN neighbors n ON f.id = n.face_id AND f.part_id = n.part_id
+JOIN faces n_face ON n.neighbor_id = n_face.id AND n.part_id = n_face.part_id
+WHERE f.part_id = 'P018' AND n_face.surface = 'CYLINDER'",4.64,,False
+Q057,topology,faces_next_to_cyl,router,0,2,2,True,True,sql,"WITH neighbors AS (
+    SELECT part_id, face_a AS face_id, face_b AS neighbor_id, convexity FROM face_adjacency
+    UNION ALL
+    SELECT part_id, face_b AS face_id, face_a AS neighbor_id, convexity FROM face_adjacency
+)
+SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN neighbors n ON f.id = n.face_id AND f.part_id = n.part_id
+JOIN faces n_face ON n.neighbor_id = n_face.id AND n.part_id = n_face.part_id
+WHERE f.part_id = 'P018' AND n_face.surface = 'CYLINDER'",4.7,,True
+Q058,topology,faces_next_to_cyl,text_rag,0,2,0,False,,,,4.72,,False
+Q058,topology,faces_next_to_cyl,cypher,0,2,2,True,True,,"MATCH (p:Part {id:'P017'})-[:HAS_FACE]->(f:Face)-[:ADJACENT_TO]-(adj:Face {surface:'CYLINDER'})
+RETURN count(DISTINCT f)",5.3,,False
+Q058,topology,faces_next_to_cyl,sql,0,2,2,True,True,,"SELECT COUNT(DISTINCT fa.face_a)
+FROM face_adjacency fa
+JOIN faces f ON fa.face_b = f.id
+WHERE fa.part_id = 'P017' AND f.surface = 'CYLINDER'
+UNION
+SELECT COUNT(DISTINCT fa.face_b)
+FROM face_adjacency fa
+JOIN faces f ON fa.face_a = f.id
+WHERE fa.part_id = 'P017' AND f.surface = 'CYLINDER'",5.15,,False
+Q058,topology,faces_next_to_cyl,router,0,2,2,True,True,sql,"SELECT COUNT(DISTINCT fa.face_a)
+FROM face_adjacency fa
+JOIN faces f ON fa.face_b = f.id
+WHERE fa.part_id = 'P017' AND f.surface = 'CYLINDER'
+UNION
+SELECT COUNT(DISTINCT fa.face_b)
+FROM face_adjacency fa
+JOIN faces f ON fa.face_a = f.id
+WHERE fa.part_id = 'P017' AND f.surface = 'CYLINDER'",4.84,,True
+Q059,topology,faces_next_to_cyl,text_rag,0,2,"""Information not found""}
+```",False,,,,4.84,,False
+Q059,topology,faces_next_to_cyl,cypher,0,2,2,True,True,,"MATCH (p:Part {id:'P010'})-[:HAS_FACE]->(f1:Face)-[r:ADJACENT_TO]-(f2:Face {surface:'CYLINDER'})
+RETURN count(DISTINCT f1)",6.69,,False
+Q059,topology,faces_next_to_cyl,sql,0,2,3,False,True,,"SELECT COUNT(DISTINCT fa.face_a)
+FROM face_adjacency fa
+JOIN faces f_a ON fa.face_a = f_a.id
+JOIN faces f_b ON fa.face_b = f_b.id
+WHERE f_a.part_id = 'P010' 
+  AND (f_a.surface = 'CYLINDER' OR f_b.surface = 'CYLINDER')",4.18,,False
+Q059,topology,faces_next_to_cyl,router,0,2,3,False,True,sql,"SELECT COUNT(DISTINCT fa.face_a)
+FROM face_adjacency fa
+JOIN faces f_a ON fa.face_a = f_a.id
+JOIN faces f_b ON fa.face_b = f_b.id
+WHERE f_a.part_id = 'P010' 
+  AND (f_a.surface = 'CYLINDER' OR f_b.surface = 'CYLINDER')",4.25,,True
+Q060,topology,faces_next_to_cyl,text_rag,0,2,null,False,,,,4.87,,False
+Q060,topology,faces_next_to_cyl,cypher,0,2,2,True,True,,"MATCH (p:Part {id:'P015'})-[:HAS_FACE]->(f:Face)-[:ADJACENT_TO]-(adj:Face {surface:'CYLINDER'})
+RETURN count(DISTINCT f)",5.41,,False
+Q060,topology,faces_next_to_cyl,sql,0,2,2,True,True,,"WITH neighbors AS (
+    SELECT part_id, face_a AS face_id, face_b AS neighbor_id, convexity FROM face_adjacency
+    UNION ALL
+    SELECT part_id, face_b AS face_id, face_a AS neighbor_id, convexity FROM face_adjacency
+)
+SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN neighbors n ON f.id = n.face_id AND f.part_id = n.part_id
+JOIN faces nf ON n.neighbor_id = nf.id AND n.part_id = nf.part_id
+WHERE f.part_id = 'P015' AND nf.surface = 'CYLINDER'",5.16,,False
+Q060,topology,faces_next_to_cyl,router,0,2,2,True,True,sql,"WITH neighbors AS (
+    SELECT part_id, face_a AS face_id, face_b AS neighbor_id, convexity FROM face_adjacency
+    UNION ALL
+    SELECT part_id, face_b AS face_id, face_a AS neighbor_id, convexity FROM face_adjacency
+)
+SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN neighbors n ON f.id = n.face_id AND f.part_id = n.part_id
+JOIN faces nf ON n.neighbor_id = nf.id AND n.part_id = nf.part_id
+WHERE f.part_id = 'P015' AND nf.surface = 'CYLINDER'",4.45,,True
+Q061,topology,faces_next_to_cyl,text_rag,0,2,"""Information not available""}
+```",False,,,,5.37,,False
+Q061,topology,faces_next_to_cyl,cypher,0,2,2,True,True,,"MATCH (p:Part {id:'P013'})-[:HAS_FACE]->(f:Face)
+WHERE EXISTS {
+  MATCH (f)-[:ADJACENT_TO]-(neighbor:Face {surface:'CYLINDER'})
+}
+RETURN count(f)",4.81,,False
+Q061,topology,faces_next_to_cyl,sql,0,2,"[0, 2]",False,True,,"SELECT COUNT(DISTINCT fa.face_a)
+FROM face_adjacency fa
+JOIN faces f ON f.id = fa.face_b
+WHERE fa.part_id = 'P013' AND f.surface = 'CYLINDER'
+UNION
+SELECT COUNT(DISTINCT fa.face_b)
+FROM face_adjacency fa
+JOIN faces f ON f.id = fa.face_a
+WHERE fa.part_id = 'P013' AND f.surface = 'CYLINDER'",5.32,,False
+Q061,topology,faces_next_to_cyl,router,0,2,"[0, 2]",False,True,sql,"SELECT COUNT(DISTINCT fa.face_a)
+FROM face_adjacency fa
+JOIN faces f ON f.id = fa.face_b
+WHERE fa.part_id = 'P013' AND f.surface = 'CYLINDER'
+UNION
+SELECT COUNT(DISTINCT fa.face_b)
+FROM face_adjacency fa
+JOIN faces f ON f.id = fa.face_a
+WHERE fa.part_id = 'P013' AND f.surface = 'CYLINDER'",4.44,,True
+Q062,topology,faces_next_to_cyl,text_rag,0,3,"""Information not found""}
+```",False,,,,5.07,,False
+Q062,topology,faces_next_to_cyl,cypher,0,3,3,True,True,,"MATCH (:Part {id:'P007'})-[:HAS_FACE]->(f1:Face)-[:ADJACENT_TO]-(f2:Face {surface:'CYLINDER'})
+RETURN count(DISTINCT f1)",5.17,,False
+Q062,topology,faces_next_to_cyl,sql,0,3,3,True,True,,"SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN parts p ON f.part_id = p.id
+JOIN face_adjacency fa ON (f.id = fa.face_a OR f.id = fa.face_b)
+JOIN faces f_adj ON (
+    (fa.face_a = f.id AND fa.face_b = f_adj.id) OR 
+    (fa.face_b = f.id AND fa.face_a = f_adj.id)
+)
+WHERE p.id = 'P007' AND f_adj.surface = 'CYLINDER'",4.99,,False
+Q062,topology,faces_next_to_cyl,router,0,3,3,True,True,sql,"SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN parts p ON f.part_id = p.id
+JOIN face_adjacency fa ON (f.id = fa.face_a OR f.id = fa.face_b)
+JOIN faces f_adj ON (
+    (fa.face_a = f.id AND fa.face_b = f_adj.id) OR 
+    (fa.face_b = f.id AND fa.face_a = f_adj.id)
+)
+WHERE p.id = 'P007' AND f_adj.surface = 'CYLINDER'",4.69,,True
+Q063,topology,faces_next_to_cyl,text_rag,0,3,"null}
+```",False,,,,5.37,,False
+Q063,topology,faces_next_to_cyl,cypher,0,3,3,True,True,,"MATCH (p:Part {id:'P025'})-[:HAS_FACE]->(f1:Face)-[r:ADJACENT_TO]-(f2:Face {surface:'CYLINDER'})
+RETURN count(DISTINCT f1)",5.15,,False
+Q063,topology,faces_next_to_cyl,sql,0,3,3,True,True,,"WITH neighbors AS (
+    SELECT part_id, face_a AS face_id, face_b AS neighbor_id FROM face_adjacency
+    UNION ALL
+    SELECT part_id, face_b AS face_id, face_a AS neighbor_id FROM face_adjacency
+)
+SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN neighbors n ON f.id = n.face_id AND f.part_id = n.part_id
+JOIN faces nf ON n.neighbor_id = nf.id AND n.part_id = nf.part_id
+WHERE f.part_id = 'P025' AND nf.surface = 'CYLINDER'",5.01,,False
+Q063,topology,faces_next_to_cyl,router,0,3,3,True,True,sql,"WITH neighbors AS (
+    SELECT part_id, face_a AS face_id, face_b AS neighbor_id FROM face_adjacency
+    UNION ALL
+    SELECT part_id, face_b AS face_id, face_a AS neighbor_id FROM face_adjacency
+)
+SELECT COUNT(DISTINCT f.id)
+FROM faces f
+JOIN neighbors n ON f.id = n.face_id AND f.part_id = n.part_id
+JOIN faces nf ON n.neighbor_id = nf.id AND n.part_id = nf.part_id
+WHERE f.part_id = 'P025' AND nf.surface = 'CYLINDER'",4.37,,True
+Q064,topology,faces_next_to_cyl,text_rag,0,2,"""Information not available in the context.""",False,,,,5.97,,False
+Q064,topology,faces_next_to_cyl,cypher,0,2,2,True,True,,"MATCH (p:Part {id:'P030'})-[:HAS_FACE]->(f:Face)
+WHERE EXISTS {
+  MATCH (f)-[:ADJACENT_TO]-(adj:Face {surface:'CYLINDER'})
+}
+RETURN count(f)",4.85,,False
+Q064,topology,faces_next_to_cyl,sql,0,2,3,False,True,,"SELECT COUNT(DISTINCT fa.face_a)
+FROM face_adjacency fa
+JOIN faces f_a ON fa.face_a = f_a.id
+JOIN faces f_b ON fa.face_b = f_b.id
+WHERE fa.part_id = 'P030'
+  AND (f_a.surface = 'CYLINDER' OR f_b.surface = 'CYLINDER')",4.65,,False
+Q064,topology,faces_next_to_cyl,router,0,2,3,False,True,sql,"SELECT COUNT(DISTINCT fa.face_a)
+FROM face_adjacency fa
+JOIN faces f_a ON fa.face_a = f_a.id
+JOIN faces f_b ON fa.face_b = f_b.id
+WHERE fa.part_id = 'P030'
+  AND (f_a.surface = 'CYLINDER' OR f_b.surface = 'CYLINDER')",5.02,,True
+Q065,cross_source,blind_for_thread,text_rag,0,"['P001', 'P009', 'P029']","[]}
+```",False,,,,14.04,,False
+Q065,cross_source,blind_for_thread,cypher,0,"['P001', 'P009', 'P029']","['P029', 'P001', 'P009']",True,True,,"MATCH (p:Part)-[:HAS_FEATURE]->(f:Feature {type:'blind_hole'}), (t:Thread {designation:'M4'})
+WHERE f.diameter = t.tap_drill
+RETURN DISTINCT p.id",0.69,,False
+Q065,cross_source,blind_for_thread,sql,0,"['P001', 'P009', 'P029']","['P001', 'P009', 'P029']",True,True,,"SELECT DISTINCT p.id 
+FROM parts p 
+JOIN features f ON p.id = f.part_id 
+JOIN threads t ON t.designation = 'M4' 
+WHERE f.type = 'blind_hole' AND f.diameter = t.tap_drill",4.99,,False
+Q065,cross_source,blind_for_thread,router,0,"['P001', 'P009', 'P029']","['P001', 'P009', 'P029']",True,True,sql,"SELECT DISTINCT p.id 
+FROM parts p 
+JOIN features f ON p.id = f.part_id 
+JOIN threads t ON t.designation = 'M4' 
+WHERE f.type = 'blind_hole' AND f.diameter = t.tap_drill",5.09,,True
+Q066,cross_source,blind_for_thread,text_rag,0,['P008'],"[]}
+```",False,,,,4.85,,False
+Q066,cross_source,blind_for_thread,cypher,0,['P008'],P008,True,True,,"MATCH (t:Thread {designation:'M5'}), (p:Part)-[:HAS_FEATURE]->(f:Feature {type:'blind_hole'})
+WHERE f.diameter = t.tap_drill
+RETURN DISTINCT p.id",10.49,,False
+Q066,cross_source,blind_for_thread,sql,0,['P008'],P008,True,True,,SELECT DISTINCT f.part_id FROM features f JOIN threads t ON f.diameter = t.tap_drill WHERE f.type = 'blind_hole' AND t.designation = 'M5',4.53,,False
+Q066,cross_source,blind_for_thread,router,0,['P008'],P008,True,True,sql,SELECT DISTINCT f.part_id FROM features f JOIN threads t ON f.diameter = t.tap_drill WHERE f.type = 'blind_hole' AND t.designation = 'M5',4.76,,True
+Q067,cross_source,blind_for_thread,text_rag,0,"['P007', 'P014', 'P025', 'P026']","[]}
+```",False,,,,5.16,,False
+Q067,cross_source,blind_for_thread,cypher,0,"['P007', 'P014', 'P025', 'P026']","['P014', 'P025', 'P007', 'P026']",True,True,,"MATCH (p:Part)-[:HAS_FEATURE]->(f:Feature {type:'blind_hole'}), (t:Thread {designation:'M6'})
+WHERE f.diameter = t.tap_drill
+RETURN DISTINCT p.id",10.26,,False
+Q067,cross_source,blind_for_thread,sql,0,"['P007', 'P014', 'P025', 'P026']","['P007', 'P014', 'P025', 'P026']",True,True,,"SELECT DISTINCT f.part_id 
+FROM features f 
+JOIN threads t ON f.diameter = t.tap_drill 
+WHERE f.type = 'blind_hole' AND t.designation = 'M6'",4.87,,False
+Q067,cross_source,blind_for_thread,router,0,"['P007', 'P014', 'P025', 'P026']","['P007', 'P014', 'P025', 'P026']",True,True,sql,"SELECT DISTINCT f.part_id 
+FROM features f 
+JOIN threads t ON f.diameter = t.tap_drill 
+WHERE f.type = 'blind_hole' AND t.designation = 'M6'",5.06,,True
+Q068,cross_source,blind_for_thread,text_rag,0,"['P003', 'P004', 'P023', 'P028']","[]}
+```",False,,,,5.65,,False
+Q068,cross_source,blind_for_thread,cypher,0,"['P003', 'P004', 'P023', 'P028']","['P003', 'P004', 'P028', 'P023']",True,True,,"MATCH (p:Part)-[:HAS_FEATURE]->(f:Feature {type:'blind_hole'}), (t:Thread {designation:'M8'})
+WHERE f.diameter = t.tap_drill
+RETURN DISTINCT p.id",4.29,,False
+Q068,cross_source,blind_for_thread,sql,0,"['P003', 'P004', 'P023', 'P028']","['P003', 'P004', 'P023', 'P028']",True,True,,"SELECT DISTINCT f.part_id 
+FROM features f 
+JOIN threads t ON f.diameter = t.tap_drill 
+WHERE f.type = 'blind_hole' AND t.designation = 'M8'",5.42,,False
+Q068,cross_source,blind_for_thread,router,0,"['P003', 'P004', 'P023', 'P028']","['P003', 'P004', 'P023', 'P028']",True,True,sql,"SELECT DISTINCT f.part_id 
+FROM features f 
+JOIN threads t ON f.diameter = t.tap_drill 
+WHERE f.type = 'blind_hole' AND t.designation = 'M8'",5.82,,True
+Q069,cross_source,mass_g,text_rag,0,558.6029145314279,"569.28}
+```",False,,,,4.03,,False
+Q069,cross_source,mass_g,cypher,0,558.6029145314279,558.6029145314279,True,True,,"MATCH (p:Part {id:'P011'})-[:MADE_OF]->(m:Material)
+RETURN p.volume_mm3 * m.density / 1000.0 AS mass_g",38.15,,False
+Q069,cross_source,mass_g,sql,0,558.6029145314279,558.6029145314279,True,True,,SELECT p.volume_mm3 * m.density_g_cm3 / 1000. FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P011',1.59,,False
+Q069,cross_source,mass_g,router,0,558.6029145314279,558.6029145314279,True,True,sql,SELECT p.volume_mm3 * m.density_g_cm3 / 1000. FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P011',4.2,,True
+Q070,cross_source,mass_g,text_rag,0,365.4283373251989,"369.27945}
+```",False,,,,5.26,,False
+Q070,cross_source,mass_g,cypher,0,365.4283373251989,365.4283373251989,True,True,,"MATCH (p:Part {id:'P026'})-[:MADE_OF]->(m:Material)
+RETURN p.volume_mm3 * m.density / 1000.0 AS mass_grams",5.19,,False
+Q070,cross_source,mass_g,sql,0,365.4283373251989,365.4283373251989,True,True,,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P026',4.57,,False
+Q070,cross_source,mass_g,router,0,365.4283373251989,365.4283373251989,True,True,sql,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P026',4.76,,True
+Q071,cross_source,mass_g,text_rag,0,236.7691588331218,"236.7688}
+```",True,,,,5.24,,False
+Q071,cross_source,mass_g,cypher,0,236.7691588331218,236.7691588331218,True,True,,"MATCH (p:Part {id:'P015'})-[:MADE_OF]->(m:Material)
+RETURN (p.volume_mm3 * m.density) / 1000.0",4.99,,False
+Q071,cross_source,mass_g,sql,0,236.7691588331218,236.7691588331218,True,True,,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P015',6.0,,False
+Q071,cross_source,mass_g,router,0,236.7691588331218,236.7691588331218,True,True,sql,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P015',5.08,,True
+Q072,cross_source,mass_g,text_rag,0,501.18518938517263,"510.76}
+```",False,,,,4.06,,False
+Q072,cross_source,mass_g,cypher,0,501.18518938517263,501.18518938517263,True,True,,"MATCH (p:Part {id:'P014'})-[:MADE_OF]->(m:Material)
+RETURN (p.volume_mm3 * m.density) / 1000.0 AS mass_g",5.09,,False
+Q072,cross_source,mass_g,sql,0,501.18518938517263,501.18518938517263,True,True,,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P014',4.73,,False
+Q072,cross_source,mass_g,router,0,501.18518938517263,501.18518938517263,True,True,sql,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P014',5.06,,True
+Q073,cross_source,mass_g,text_rag,0,630.0607323399568,"63.0064}
+```",False,,,,6.25,,False
+Q073,cross_source,mass_g,cypher,0,630.0607323399568,630.0607323399568,True,True,,"MATCH (p:Part {id:'P010'})-[:MADE_OF]->(m:Material)
+RETURN p.volume_mm3 * m.density / 1000.0 AS mass_g",3.8,,False
+Q073,cross_source,mass_g,sql,0,630.0607323399568,630.0607323399568,True,True,,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P010',9.09,,False
+Q073,cross_source,mass_g,router,0,630.0607323399568,630.0607323399568,True,True,sql,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P010',0.95,,True
+Q074,cross_source,mass_g,text_rag,0,1793.135635348943,"1793.136}
+```",True,,,,4.88,,False
+Q074,cross_source,mass_g,cypher,0,1793.135635348943,1793.135635348943,True,True,,MATCH (p:Part {id:'P005'})-[:MADE_OF]->(m:Material) RETURN p.volume_mm3 * m.density / 1000.0,5.18,,False
+Q074,cross_source,mass_g,sql,0,1793.135635348943,1793.135635348943,True,True,,SELECT p.volume_mm3 * m.density_g_cm3 / 1000. FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P005',4.83,,False
+Q074,cross_source,mass_g,router,0,1793.135635348943,1793.135635348943,True,True,sql,SELECT p.volume_mm3 * m.density_g_cm3 / 1000. FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P005',5.49,,True
+Q075,cross_source,mass_g,text_rag,0,134.761134565669,"134.7624}
+```",True,,,,4.74,,False
+Q075,cross_source,mass_g,cypher,0,134.761134565669,134.761134565669,True,True,,MATCH (p:Part {id:'P008'})-[:MADE_OF]->(m:Material) RETURN p.volume_mm3 * m.density / 1000.0,4.81,,False
+Q075,cross_source,mass_g,sql,0,134.761134565669,134.761134565669,True,True,,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P008',4.8,,False
+Q075,cross_source,mass_g,router,0,134.761134565669,134.761134565669,True,True,sql,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P008',4.97,,True
+Q076,cross_source,mass_g,text_rag,0,398.93200152346293,"null}
+```",False,,,,5.09,,False
+Q076,cross_source,mass_g,cypher,0,398.93200152346293,398.93200152346293,True,True,,MATCH (p:Part {id:'P017'})-[:MADE_OF]->(m:Material) RETURN p.volume_mm3 * m.density / 1000.0,5.37,,False
+Q076,cross_source,mass_g,sql,0,398.93200152346293,398.93200152346293,True,True,,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P017',4.69,,False
+Q076,cross_source,mass_g,router,0,398.93200152346293,398.93200152346293,True,True,sql,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P017',4.86,,True
+Q077,cross_source,mass_g,text_rag,0,1247.1938266183554,"124.630046}
+```",False,,,,5.16,,False
+Q077,cross_source,mass_g,cypher,0,1247.1938266183554,1247.1938266183554,True,True,,MATCH (p:Part {id:'P019'})-[:MADE_OF]->(m:Material) RETURN p.volume_mm3 * m.density / 1000.0,5.25,,False
+Q077,cross_source,mass_g,sql,0,1247.1938266183554,1247.1938266183554,True,True,,SELECT p.volume_mm3 * m.density_g_cm3 / 1000. FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P019',4.44,,False
+Q077,cross_source,mass_g,router,0,1247.1938266183554,1247.1938266183554,True,True,sql,SELECT p.volume_mm3 * m.density_g_cm3 / 1000. FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P019',5.04,,True
+Q078,cross_source,mass_g,text_rag,0,1670.8125162189594,"""Information about the density of Steel AISI 1045 is missing from the context.""}
+```",False,,,,5.27,,False
+Q078,cross_source,mass_g,cypher,0,1670.8125162189594,1670.8125162189594,True,True,,"MATCH (p:Part {id:'P021'})-[:MADE_OF]->(m:Material)
+RETURN p.volume_mm3 * m.density / 1000.0 AS mass_g",5.93,,False
+Q078,cross_source,mass_g,sql,0,1670.8125162189594,1670.8125162189594,True,True,,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P021',4.49,,False
+Q078,cross_source,mass_g,router,0,1670.8125162189594,1670.8125162189594,True,True,sql,SELECT p.volume_mm3 * m.density_g_cm3 / 1000.0 FROM parts p JOIN materials m ON p.material = m.name WHERE p.id = 'P021',4.41,,True
+Q079,knowledge,tap_drill,text_rag,0,8.5,"8.5}
+```",True,,,,5.26,,False
+Q079,knowledge,tap_drill,cypher,0,8.5,8.5,True,True,,MATCH (t:Thread {designation:'M10'}) RETURN t.tap_drill,4.89,,False
+Q079,knowledge,tap_drill,sql,0,8.5,8.5,True,True,,SELECT tap_drill FROM threads WHERE designation='M10',5.23,,False
+Q079,knowledge,tap_drill,router,0,8.5,8.5,True,True,sql,SELECT tap_drill FROM threads WHERE designation='M10',4.69,,True
+Q080,knowledge,tap_drill,text_rag,0,5.0,"5.0}
+```",True,,,,4.83,,False
+Q080,knowledge,tap_drill,cypher,0,5.0,5.0,True,True,,MATCH (t:Thread {designation:'M6'}) RETURN t.tap_drill,4.97,,False
+Q080,knowledge,tap_drill,sql,0,5.0,5.0,True,True,,SELECT tap_drill FROM threads WHERE designation='M6',5.8,,False
+Q080,knowledge,tap_drill,router,0,5.0,5.0,True,True,sql,SELECT tap_drill FROM threads WHERE designation='M6',4.33,,True
+Q081,knowledge,tap_drill,text_rag,0,2.5,"2.5}
+```",True,,,,5.92,,False
+Q081,knowledge,tap_drill,cypher,0,2.5,2.5,True,True,,MATCH (t:Thread {designation:'M3'}) RETURN t.tap_drill,5.68,,False
+Q081,knowledge,tap_drill,sql,0,2.5,2.5,True,True,,SELECT tap_drill FROM threads WHERE designation='M3',3.79,,False
+Q081,knowledge,tap_drill,router,0,2.5,2.5,True,True,sql,SELECT tap_drill FROM threads WHERE designation='M3',5.92,,True
+Q082,knowledge,tap_drill,text_rag,0,10.2,"10.2}
+```",True,,,,3.66,,False
+Q082,knowledge,tap_drill,cypher,0,10.2,10.2,True,True,,MATCH (t:Thread {designation:'M12'}) RETURN t.tap_drill,4.95,,False
+Q082,knowledge,tap_drill,sql,0,10.2,10.2,True,True,,SELECT tap_drill FROM threads WHERE designation='M12',6.03,,False
+Q082,knowledge,tap_drill,router,0,10.2,10.2,True,True,sql,SELECT tap_drill FROM threads WHERE designation='M12',3.94,,True

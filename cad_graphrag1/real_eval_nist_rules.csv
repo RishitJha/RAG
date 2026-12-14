@@ -1,0 +1,12 @@
+file,faces,surfaces,features,secs
+nist_ctc_01_asme1_rd.stp,139,"{'PLANE': 80, 'CYLINDER': 57, 'CONE': 2}","{'countersunk_hole': 2, 'slot': 19, 'through_hole': 8, 'blind_hole': 1, 'fillet': 9, 'chamfer': 8}",2.2
+nist_ctc_02_asme1_rc.stp,663,"{'PLANE': 129, 'CYLINDER': 318, 'CONE': 158, 'BSPLINE': 34, 'SPHERE': 24}","{'countersunk_hole': 64, 'slot': 35, 'counterbored_hole': 9, 'blind_hole': 2, 'through_hole': 1, 'fillet': 56, 'chamfer': 51}",6.3
+nist_ctc_03_asme1_rc.stp,139,"{'PLANE': 86, 'CYLINDER': 53}","{'slot': 14, 'through_hole': 15, 'blind_hole': 1, 'fillet': 13, 'chamfer': 11}",1.2
+nist_ctc_04_asme1_rd.stp,517,"{'CONE': 116, 'CYLINDER': 238, 'PLANE': 112, 'TORUS': 29, 'SPHERE': 22}","{'countersunk_hole': 52, 'slot': 42, 'blind_hole': 5, 'through_hole': 2, 'fillet': 35, 'chamfer': 26}",2.3
+nist_ctc_05_asme1_rd.stp,208,"{'PLANE': 62, 'CYLINDER': 100, 'TORUS': 7, 'BSPLINE': 9, 'SPHERE': 4, 'CONE': 26}","{'countersunk_hole': 8, 'slot': 13, 'counterbored_hole': 10, 'blind_hole': 1, 'fillet': 2, 'chamfer': 5}",1.2
+nist_ftc_06_asme1_rd.stp,144,"{'PLANE': 71, 'CYLINDER': 58, 'CONE': 4, 'SPHERE': 5, 'TORUS': 6}","{'countersunk_hole': 2, 'slot': 13, 'counterbored_hole': 8, 'through_hole': 2, 'blind_hole': 3, 'fillet': 4, 'chamfer': 7}",1.0
+nist_ftc_07_asme1_rd.stp,269,"{'TORUS': 24, 'CYLINDER': 106, 'PLANE': 73, 'CONE': 28, 'SPHERE': 18, 'BSPLINE': 20}","{'countersunk_hole': 8, 'slot': 29, 'counterbored_hole': 4, 'through_hole': 11, 'fillet': 20, 'chamfer': 44}",1.2
+nist_ftc_08_asme1_rc.stp,270,"{'CYLINDER': 157, 'PLANE': 81, 'SPHERE': 20, 'TORUS': 12}","{'slot': 40, 'through_hole': 24, 'blind_hole': 1, 'fillet': 26, 'chamfer': 10}",2.9
+nist_ftc_09_asme1_rd.stp,158,"{'PLANE': 62, 'CYLINDER': 88, 'CONE': 8}","{'countersunk_hole': 4, 'slot': 16, 'through_hole': 30, 'blind_hole': 1, 'fillet': 2, 'chamfer': 10}",5.3
+nist_ftc_10_asme1_rb.stp,214,"{'CYLINDER': 103, 'TORUS': 39, 'PLANE': 53, 'SPHERE': 10, 'CONE': 8, 'BSPLINE': 1}","{'countersunk_hole': 8, 'slot': 14, 'counterbored_hole': 8, 'through_hole': 17, 'fillet': 24}",1.4
+nist_ftc_11_asme1_rb.stp,6,"{'CYLINDER': 2, 'PLANE': 2, 'TORUS': 2}",{'through_hole': 1},0.2
